@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'self' 'unsafe-inline'; script-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Human–AI Conflicts in Context: A Bilingual Dataset of Cases and Public Discourse</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<header>
+<h1>Human–AI Conflicts in Context: A Bilingual Dataset of Cases and Public Discourse</h1>
+<p>Layer 3 discussion map · 259,226 records across six platforms</p>
+<div class="release">
+<strong>Public edition</strong>
+<a href="layer3.sqlite.gz" download>Download SQLite ↓</a>
+<a href="https://github.com/ZZZAry/HACD-SMIR-Layer3" rel="noreferrer" target="_blank">Code and data guide ↗</a>
+<span id="online">De-identified records. Original text can be opened in the offline copy only.</span>
+<details id="offline" hidden>
+<summary>Connect local text</summary>
+<p>Select the matching “Full corpus map files” folder. Text stays on this device and is cleared on reload. Public IDs and statistics remain unchanged.</p>
+<label>Local folder <input id="pickLocal" type="file" webkitdirectory multiple>
+</label>
+<button id="forgetText" hidden>Disconnect</button> <span role="status" id="localStatus">No private files connected.</span>
+</details>
+</div>
+</header>
+<nav id="platforms" aria-label="Platform">
+<b>Platform</b>
+</nav>
+<div class="filters">
+<label>STM event topic<select id="topic">
+</select>
+</label>
+<label>Discussion point<select id="point">
+</select>
+</label>
+<p id="counts" role="status">Loading record index…</p>
+</div>
+<section class="card compare" id="comparison">
+<table aria-describedby="compareNote">
+<caption>
+<span id="compareTitle">
+</span>
+<small id="compareNote">
+</small>
+</caption>
+<thead>
+<tr>
+<th scope="col">Platform / group</th>
+<th scope="col">Discussion point</th>
+<th scope="col">All links</th>
+<th scope="col">Share</th>
+<th scope="col">Scored</th>
+<th scope="col">Positive</th>
+<th scope="col">Negative</th>
+<th scope="col">Neutral</th>
+</tr>
+</thead>
+<tbody id="compareRows">
+</tbody>
+</table>
+</section>
+<div class="legend" id="mapLegend">
+<b>Scored comments</b>
+<span>
+<i class="pin" style="background:var(--pos)">
+</i>Positive</span>
+<span>
+<i class="pin" style="background:var(--neg)">
+</i>Negative</span>
+<span>
+<i class="pin" style="background:var(--neu)">
+</i>Neutral</span>
+<span>Split pin: stance differs by topic or by what the commenter evaluates</span>
+</div>
+<div class="grid" id="mapGrid">
+<section class="card">
+<div class="maptools">
+<button id="minus" aria-label="Zoom out">−</button>
+<b id="zoomval">1×</b>
+<button id="plus" aria-label="Zoom in">+</button>
+<button id="reset">Reset view</button>
+<label>
+<input type="checkbox" id="labels" checked> Topic labels</label>
+<label>
+<input type="checkbox" id="showPins" disabled> Show comment pins</label>
+<span class="state" id="mode">
+</span>
+</div>
+<div class="scene" id="scene">
+<canvas tabindex="0" id="map" aria-label="Full corpus text map. Use plus and minus to zoom and arrow keys to pan.">
+</canvas>
+</div>
+<p class="hint">Select a pin or ranked sample to inspect topic labels, stance and linked records. Choose a discussion point to browse its scored comments. Zoom in or hide topic labels to reveal nearby pins.</p>
+<details class="methods">
+<summary>Map positions, counts and stance</summary>
+<p>The original 3,345 texts keep their published 2D t-SNE coordinates. The other 255,881 records receive estimated positions from the eight closest reference texts by cosine similarity using multilingual E5-small. We interpolate their coordinates with more weight on semantically close neighbours near the closest match on the reference map. The pale regions remain fixed. The unfiltered reader opens with ten ranked samples per platform. YouTube and Bilibili videos are ranked by archived views, Hacker News stories by points, Zhihu sources by upvotes and Weibo posts by likes. One Layer 3 record represents each ranked source, using a comment with an identifiable stance. Reddit comments are ranked by their own scores because the source table omits parent posts. Ties are ordered by source ID. Rankings use corpus sources with a recorded metric and at least one comment with identifiable stance. Reviewed samples retain their comment-level stance labels. The public edition omits quotes, source titles, native IDs and precise engagement metrics. These comment-level readings appear in the overview. Topic-specific scores and percentages use the stored record–topic annotations. Filters and stance statistics use the complete underlying corpus. The thread view shows records linked to the same source, including records outside the active filter. A reply edge requires a recorded parent comment ID. After point selection, the display limit is 40 pins at 1× and increases gradually with zoom, up to 120. Spacing between visible pins is maintained in screen pixels. Each displayed pin uses an actual record position. The full reader includes every matching scored record. Topic and discussion-point filters use the stored annotations for each record.</p>
+<p>The encoder reads up to 192 tokens of cleaned text (original text when cleaning leaves no body). Public previews show topic labels. The offline copy can display original text from a matching local archive.</p>
+<p>A record can have several topic links. Discussion-point shares use all links for the selected platform and topic. Stance shares use scored links for that discussion point. Posts, replies and timed video comments retain their source record types.</p>
+</details>
+</section>
+<aside class="card side sticky">
+<div class="row tabs">
+<button id="recordsTab">Records</button>
+<button id="pointsTab">Discussion points</button>
+</div>
+<section id="reader">
+<div id="browsePane">
+<h2 id="browseHeading">Top 10 per platform</h2>
+<div id="sampleTools">
+<label>Browse<select id="browseMode">
+<option value="top">Top 10 per platform</option>
+<option value="all">Scored records</option>
+<option value="corpus">All records</option>
+</select>
+</label>
+<label id="rankScopeLabel">Sample list<select id="rankScope">
+<option value="-1">All six platforms</option>
+</select>
+</label>
+</div>
+<p class="fine" id="sampleNote">
+</p>
+<div id="cluster">
+</div>
+<div class="navpage">
+<button id="prev">Previous</button>
+<label>Page <input type="number" min="1" id="page">
+</label>
+<span id="pageCount">
+</span>
+<button id="next">Next</button>
+</div>
+<p class="fine" id="range">
+</p>
+<div class="rows" id="rows">
+</div>
+</div>
+<div class="focus" id="original" aria-live="polite">
+</div>
+</section>
+<section id="ranking" hidden>
+<h2>Discussion points</h2>
+<p id="pointSummary" class="fine">
+</p>
+<div class="pointlist" id="pointlist">
+</div>
+</section>
+<p id="sourceMsg" role="alert">
+</p>
+</aside>
+</div>
+</main>
+
+<script src="metadata.js">
+</script>
+<script src="records.js">
+</script>
+<script src="positions.js">
+</script>
+<script src="threads.js">
+</script>
+<script src="map.js">
+</script>
+</body>
+</html>
