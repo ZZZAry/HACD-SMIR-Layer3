@@ -1,0 +1,7 @@
+platform_a,platform_b,displayed_value
+Zhihu,Weibo,0.24
+Zhihu,Bilibili,0.35
+Zhihu,Reddit,0.22
+Weibo,Bilibili,0.37
+Weibo,Reddit,0.18
+Bilibili,Reddit,0.36

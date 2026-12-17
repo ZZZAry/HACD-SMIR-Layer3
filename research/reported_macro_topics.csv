@@ -1,0 +1,12 @@
+topic,Zhihu_pct,Weibo_pct,Bilibili_pct,Reddit_pct,reported_lift
+Employment and labor,15,13,4,24,0.40
+Education and academia,2,2,6,1,6.17
+"Film, audio and copyright",5,19,8,8,1.27
+Privacy and surveillance,6,13,3,10,0.68
+Military and security,5,1,0,2,0.76
+Ethics and AI narratives,34,25,9,16,1.30
+"Gaming, ACG and virtual idols",14,6,24,11,1.47
+Robotics and intelligent transport,3,6,3,9,0.43
+Hardware and devices,1,2,11,3,1.81
+Tech industry and business,14,11,31,12,1.72
+Healthcare,1,2,1,4,0.32

@@ -1,0 +1,1298 @@
+case_key,collection,period,technology_family,claimant_group,respondent_group,recorded_outcome,legal_primary,legal_secondary,stm_primary
+C00267c21d4550a70,HACD,y2025,Facial recognition,Individual or creator,Company or employer,Pending,L4,,T1
+C0035ca98e568d78a,HACD,y2020to22,Recommendation,Individual or creator,Company or employer,Pending,L5,L2,T4
+C004c57a5ba41214c,China,unknown,Content assessment,,,Unknown,L2,,T8
+C00e92249f57ee202,HACD,y2026plus,Driving systems,Company or employer,Public body,Pending,L6,,T6
+C01122f539c428958,HACD,before2020,Automated assessment,Public body,Company or employer,Settled,L4,,T1
+C01800f76e44f70c1,HACD,y2024,Language models and assistants,Individual or creator,Company or employer,Pending,L2,,T3
+C019f71e6b7cb29db,HACD,y2023,Automated assessment,Individual or creator,Other or mixed,Dismissed,L2,,T1
+C01c2251fe1141247,HACD,y2020to22,Automated assessment,Individual or creator,Company or employer,Settled,L1,,T3
+C01d8e4d8a99d4ccb,HACD,y2025,Automated assessment,Public body,Company or employer,Pending,L3,,T3
+C0213dd24ca65c084,HACD,y2020to22,Facial recognition,Individual or creator,Company or employer,Plaintiff Won,L1,,T2
+C0226ca896c7ef66d,HACD,y2024,Image or video generation,Public body,Other or mixed,Pending,L7,,T5
+C026b5e9ce49721c4,China,unknown,Other or unspecified,,,Unknown,L1,,T8
+C0280aa9b256349ab,HACD,y2020to22,Driving systems,Individual or creator,Company or employer,Pending,L5,,T6
+C02c4bb3b182af461,HACD,before2020,Automated assessment,Public body,Other or mixed,Defendant Won,L7,,T1
+C02e13dced4ba35f0,HACD,y2020to22,Facial recognition,Individual or creator,Other or mixed,Unknown,L1,,T2
+C0326261d9fc7c12c,HACD,y2026plus,Language models and assistants,Individual or creator,Company or employer,Pending,L1,,T7
+C034ce652afa8ed2a,HACD,y2023,Language models and assistants,Individual or creator,Company or employer,Pending,L3,,T7
+C03511358ab89517c,HACD,y2024,Synthetic media,Public body,Company or employer,Unknown,L6,,T1
+C036def58a15d7962,China,y2025,Driving systems,,,Unknown,L7,,T6
+C0391acc64cb57f03,HACD,y2025,Synthetic media,Individual or creator,Other or mixed,Pending,L5,,T5
+C043a979dbb3d053d,HACD,before2020,Facial recognition,Individual or creator,Public body,Defendant Won,L7,,T3
+C04bb7cfb9e14a3e1,HACD,y2020to22,Facial recognition,Other or mixed,Public body,Settled,L6,,T2
+C06074a6baebc52da,HACD,y2023,Language models and assistants,Individual or creator,Company or employer,Pending,L3,,T7
+C0617fd2ecad6ae5b,HACD,y2025,Other or unspecified,Individual or creator,Company or employer,Dismissed,L4,,T1
+C0698f630b7e51816,HACD,y2024,Recommendation,Public body,Company or employer,Pending,L6,,T4
+C069a79ad68c849d3,HACD,y2020to22,Facial recognition,Individual or creator,Company or employer,Settled,L1,,T2
+C06a423d288fa8a8a,HACD,y2025,Language models and assistants,Individual or creator,Company or employer,Pending,L1,,T5
+C06e5964949167e26,HACD,y2026plus,Synthetic media,Individual or creator,Company or employer,Pending,L1,,T2
+C07302cfa962b093d,HACD,before2020,Automated assessment,Public body,Company or employer,Plaintiff Won,L6,,T1
+C0773d64c6c630c3a,HACD,y2026plus,Language models and assistants,Individual or creator,Company or employer,Pending,L5,,T4
+C07a4a4e9bb16072f,HACD,y2025,Recommendation,Public body,Company or employer,Settled,L6,,T3
+C07fdb230ad9f4e16,HACD,y2020to22,Driving systems,Public body,Other or mixed,Pending,L6,,T3
+C08144068784557eb,HACD,before2020,Automated assessment,Public body,Other or mixed,Defendant Won,L7,,T1
+C0819bc1ad734ad88,HACD,y2026plus,Language models and assistants,Individual or creator,Company or employer,Pending,L5,,T4
+C0884fa1a050aa899,China,unknown,Language models and assistants,,,Unknown,L8,,T8
+C0885b72ae18ac0cd,HACD,y2023,Automated assessment,Individual or creator,Company or employer,Withdrawn,L2,,T1
+C09443205f252e328,HACD,y2024,Automated assessment,Other or mixed,Company or employer,Pending,L6,,T1
+C09fdf7314f31fff2,HACD,y2024,Image or video generation,Individual or creator,Other or mixed,Pending,L1,,T5
+C0aec8b5899f43a11,HACD,y2020to22,Driving systems,Individual or creator,Company or employer,Settled,L5,,T6
+C0af2dfd8b80860ee,China,unknown,Other or unspecified,,,Unknown,L7,,T8
+C0b0361474e2ebb9d,HACD,before2020,Automated assessment,Individual or creator,Public body,Plaintiff Won,L6,,T1
+C0b483f07b3ab017a,HACD,before2020,Other or unspecified,Company or employer,Company or employer,Defendant Won,L3,,T7
+C0ba2282cc3b4a214,HACD,y2020to22,Automated assessment,Public body,Company or employer,Settled,L6,,T3
+C0bb00349c9fe900a,HACD,y2025,Language models and assistants,Individual or creator,Company or employer,Dismissed,L3,,T7
+C0be4c2793d6a8111,HACD,y2026plus,Synthetic media,Individual or creator,Other or mixed,Pending,L1,,T7
+C0bf162b57e4bf6b0,HACD,y2020to22,Recommendation,Public body,Company or employer,Settled,L6,,T1
+C0c2cca6e346d2016,HACD,y2020to22,Facial recognition,Public body,Company or employer,Settled,L6,,T2
+C0c390c89f60dc224,HACD,y2024,Language models and assistants,Individual or creator,Company or employer,Settled,L5,L1,T4
+C0ca085db8ab10ebb,HACD,y2020to22,Automated assessment,Individual or creator,Public body,Pending,L6,,T1
+C0cbbe0a3325c97b8,HACD,y2020to22,Automated assessment,Company or employer,Other or mixed,Defendant Won,L3,,T1
+C0cf8f25fe05c4a32,China,y2026plus,Driving systems,,,Unknown,L7,,T6
+C0d09bdd21403352e,HACD,y2024,Driving systems,Public body,Company or employer,Settled,L6,,T6
+C0d79937cd50393e5,HACD,before2020,Automated assessment,Public body,Other or mixed,Defendant Won,L7,,T1
+C0d7c99ae5a56bdba,HACD,y2024,Facial recognition,Individual or creator,Company or employer,Pending,L1,,T2
+C0d9acacf28b7f231,HACD,y2026plus,Image or video generation,Company or employer,Other or mixed,Pending,L2,,T5
+C0dc6f80558248f4f,HACD,y2025,Language models and assistants,Other or mixed,Company or employer,Pending,L3,,T7
+C0dd2eaf0ab96e47a,HACD,y2020to22,Automated assessment,Other or mixed,Public body,Plaintiff Won,L6,,T1
+C0e871136c4b8d80d,HACD,y2024,Content assessment,Other or mixed,Public body,Defendant Won,L6,,T1
+C0ef15df66891ef28,China,y2025,Other or unspecified,,,Unknown,L3,,T8
+C0f01775d08021c32,HACD,y2020to22,Recommendation,Individual or creator,Company or employer,Pending,L5,L2,T4
+C0f03c2dfa671ec5b,HACD,y2020to22,Facial recognition,Individual or creator,Other or mixed,Withdrawn,L1,,T2
+C0f0ade37aa2da0e4,HACD,before2020,Automated assessment,Individual or creator,Public body,Pending,L6,,T1
+C0f14ab39b2bc60b3,HACD,before2020,Automated assessment,Public body,Company or employer,Unknown,L6,,T1
+C0f905e2d450a3290,HACD,before2020,Facial recognition,Individual or creator,Company or employer,Defendant Won,L1,,T2
+C0f9a0ceb0c4d48f8,HACD,y2020to22,Driving systems,Public body,Company or employer,Pending,L5,,T6
+C0fabc562e07399c7,HACD,y2026plus,Image or video generation,Public body,Company or employer,Pending,L6,,T5
+C0fb9b87dc8fc620f,HACD,before2020,Automated assessment,Other or mixed,Other or mixed,Dismissed,L4,,T1
+C105266d53bbe5d81,HACD,y2020to22,Driving systems,Individual or creator,Company or employer,Settled,L2,,T3
+C105c6c9b52e3619b,HACD,y2023,Recommendation,Other or mixed,Company or employer,Pending,L5,,T4
+C108adc2b2d901f50,HACD,y2025,Commerce and allocation,Public body,Company or employer,Settled,L6,,T3
+C1098173b54f2289a,HACD,y2020to22,Facial recognition,Other or mixed,Company or employer,Settled,L1,,T2
+C10c9570edda554ad,HACD,before2020,Facial recognition,Individual or creator,Company or employer,Settled,L1,,T8
+C10d6a64c407d5a7e,HACD,y2020to22,Facial recognition,Individual or creator,Company or employer,Dismissed,L1,,T2
+C10dbbb46e9b973b6,HACD,y2023,Language models and assistants,Individual or creator,Company or employer,Pending,L3,,T7
+C10fb632d0c0d975d,HACD,y2024,Synthetic media,Company or employer,Public body,Plaintiff Won,L6,,T5
+C112cc7440aa2f140,HACD,y2025,Language models and assistants,Public body,Company or employer,Settled,L6,,T3
+C1172af4c78d19fac,HACD,before2020,Recommendation,Individual or creator,Company or employer,Defendant Won,L5,,T4
+C117b9b9bad197128,HACD,before2020,Facial recognition,Individual or creator,Company or employer,Withdrawn,L1,,T2
+C118309936385db5e,HACD,y2026plus,Recommendation,Public body,Company or employer,Settled,L6,,T3
+C1187d809bb357558,HACD,y2023,Facial recognition,Individual or creator,Public body,Settled,L6,,T8
+C11a8f5a1085b5e52,HACD,y2025,Language models and assistants,Company or employer,Company or employer,Pending,L3,,T6
+C120aabdc3d84e4ed,China,unknown,Synthetic media,,,Unknown,L1,,T8
+C124babc0ccec6f08,HACD,y2020to22,Driving systems,Individual or creator,Company or employer,Defendant Won,L5,,T6
+C125093480ebd4659,HACD,y2024,Language models and assistants,Other or mixed,Company or employer,Pending,L3,,T7
+C125fe0a41827cbbf,HACD,y2020to22,Content assessment,Public body,Other or mixed,Defendant Won,L7,,T6
+C12c1c34da83602f2,HACD,y2020to22,Automated assessment,Individual or creator,Public body,Pending,L6,,T1
+C12dbbf6378b99049,HACD,y2024,Synthetic media,Individual or creator,Public body,Plaintiff Won,L6,,T5
+C12fc506f8672f5ea,HACD,y2025,Image or video generation,Company or employer,Company or employer,Pending,L2,,T5
+C1383b730f5b76c10,HACD,y2020to22,Facial recognition,Individual or creator,Company or employer,Dismissed,L1,,T2
+C13a4f77c81abe929,HACD,y2025,Automated assessment,Public body,Other or mixed,Pending,L6,,T3
+C13c3f89276fc78b1,HACD,y2024,Automated assessment,Company or employer,Company or employer,Pending,L3,,T7
+C13e7dee7f5e35e1c,HACD,y2020to22,Facial recognition,Individual or creator,Public body,Settled,L6,,T8
+C145f3f3e7cc9fbef,HACD,before2020,Content assessment,Public body,Other or mixed,Defendant Won,L7,,T6
+C14798f15a9b158d7,HACD,y2024,Automated assessment,Public body,Company or employer,Settled,L6,,T3
+C14aa6c52566984fe,HACD,y2026plus,Language models and assistants,Other or mixed,Company or employer,Pending,L3,,T7
+C14b860ba3b6ac97c,HACD,y2025,Driving systems,Company or employer,Public body,Withdrawn,L6,,T1
+C14db170f545b2f1a,HACD,y2023,Synthetic media,Public body,Company or employer,Settled,L6,,T3
+C14fc345cb4f063bc,HACD,y2024,Language models and assistants,Public body,Company or employer,Settled,L6,,T3
+C150ea682219d8fe7,HACD,before2020,Automated assessment,Public body,Other or mixed,Settled,L6,,T1
+C151f38a23f10c80f,China,unknown,Facial recognition,,,Unknown,L2,,T8
+C1545a28734572b66,HACD,y2024,Recommendation,Public body,Company or employer,Pending,L6,,T4
+C15b31743d66c14fa,HACD,y2025,Automated assessment,Public body,Company or employer,Settled,L6,,T1
+C15e6f3c4070d26d9,HACD,y2020to22,Recommendation,Individual or creator,Company or employer,Unknown,L5,,T4
+C15f8a3dd43eab521,HACD,y2024,Language models and assistants,Public body,Company or employer,Settled,L6,,T3
+C166b208a3cbdb164,HACD,y2020to22,Recommendation,Individual or creator,Company or employer,Defendant Won,L5,,T4
+C167c3c59ec137a78,HACD,y2025,Language models and assistants,Public body,Other or mixed,Settled,L6,,T3
+C167e9ee03c30e58d,HACD,y2025,Recommendation,Individual or creator,Company or employer,Pending,L5,,T4
+C16b831e30bc91c74,HACD,y2023,Automated assessment,Other or mixed,Company or employer,Settled,L5,,T1
+C16e2f92ef87293de,China,unknown,Synthetic media,,,Unknown,L1,,T8
+C17102b68eec5b8ca,HACD,y2023,Recommendation,Public body,Company or employer,Settled,L6,,T3
+C17587a993528d3be,HACD,y2020to22,Facial recognition,Public body,Company or employer,Settled,L6,,T2
+C17dc68fba621bf1d,HACD,y2025,Language models and assistants,Individual or creator,Company or employer,Pending,L5,,T4
+C17f786b20210a081,China,unknown,Other or unspecified,,,Unknown,L3,,T8
+C181a360dc5dd93bf,HACD,y2020to22,Automated assessment,Public body,Other or mixed,Plaintiff Won,L7,,T3
+C1826465b0ff8f787,HACD,before2020,Other or unspecified,Other or mixed,Public body,Defendant Won,L4,L8,T1
+C185592eb11cc52a1,HACD,y2025,Synthetic media,Individual or creator,Company or employer,Pending,L1,,T2
+C185877596cd5c230,HACD,y2020to22,Automated assessment,Other or mixed,Public body,Plaintiff Won,L6,,T1
+C186ad9eb85848d3e,HACD,y2024,Language models and assistants,Public body,Other or mixed,Pending,L6,,T3
+C188e0a2a832274af,HACD,y2024,Automated assessment,Other or mixed,Other or mixed,Dismissed,L1,,T1
+C18bcf75edf9b3248,HACD,y2020to22,Driving systems,Individual or creator,Company or employer,Pending,L2,,T6
+C190248302d38b466,HACD,y2020to22,Driving systems,Public body,Company or employer,Plaintiff Won,L6,,T6
+C1927a954223af4bc,HACD,y2023,Facial recognition,Public body,Other or mixed,Settled,L6,,T1
+C19676016a7feda52,HACD,y2024,Language models and assistants,Individual or creator,Company or employer,Pending,L2,,T3
+C19707e944f84f79a,HACD,before2020,Automated assessment,Public body,Other or mixed,Unknown,L7,,T3
+C199d19031d6bc2e1,HACD,y2023,Automated assessment,Public body,Company or employer,Pending,L3,,T3
+C19ab7df0e5444c28,HACD,y2025,Automated assessment,Public body,Company or employer,Settled,L6,,T3
+C19e5665b65faffee,HACD,y2024,Recommendation,Public body,Company or employer,Pending,L6,,T4
+C1a1184a116b1983a,HACD,before2020,Automated assessment,Public body,Company or employer,Settled,L6,,T3
+C1aabb47b1b7f3ad7,China,unknown,Facial recognition,,,Unknown,L1,,T8
+C1ad89bc83e43b662,HACD,before2020,Automated assessment,Individual or creator,Public body,Plaintiff Won,L6,,T1
+C1b2a4b63485e3b18,HACD,y2025,Language models and assistants,Company or employer,Company or employer,Pending,L3,L2,T7
+C1b2f6f5e28eb7cff,HACD,y2026plus,Image or video generation,Public body,Company or employer,Pending,L6,,T5
+C1b444672d7ca5373,HACD,y2024,Facial recognition,Individual or creator,Company or employer,Pending,L1,,T2
+C1b7473aceb8ecfd9,HACD,y2025,Language models and assistants,Other or mixed,Company or employer,Pending,L3,,T7
+C1baa63b758dbfa11,HACD,before2020,Automated assessment,Individual or creator,Company or employer,Settled,L1,,T3
+C1bbe30c838b902e0,China,unknown,Synthetic media,,,Unknown,L7,,T8
+C1bd0e9bbd755fffa,HACD,y2025,Recommendation,Public body,Company or employer,Pending,L6,,T4
+C1c04891f63f956a3,HACD,y2026plus,Synthetic media,Public body,Other or mixed,Pending,L7,,T5
+C1c440128701da84e,China,y2024,Synthetic media,,,Unknown,L3,,T8
+C1c85a5145e77abc0,HACD,before2020,Automated assessment,Other or mixed,Public body,Plaintiff Won,L4,,T1
+C1ca64466bb182a74,HACD,y2020to22,Facial recognition,Individual or creator,Company or employer,Dismissed,L1,,T2
+C1cb36fbed5f0e98a,HACD,y2024,Facial recognition,Individual or creator,Company or employer,Pending,L1,,T2
+C1cd0e93ffa05bc27,HACD,y2025,Driving systems,Public body,Company or employer,Pending,L6,,T6
+C1d37625cd2a3b0dd,HACD,y2024,Driving systems,Public body,Company or employer,Settled,L6,,T6
+C1d3a23da4bbd7335,HACD,y2020to22,Facial recognition,Individual or creator,Company or employer,Defendant Won,L1,,T2
+C1d58dea2314b8894,HACD,y2025,Language models and assistants,Individual or creator,Company or employer,Pending,L3,,T7
+C1d9ce6b3c9d7cb63,HACD,y2025,Language models and assistants,Public body,Company or employer,Pending,L6,,T4
+C1e61dea82ea6c088,HACD,before2020,Automated assessment,Individual or creator,Other or mixed,Defendant Won,L5,,T1
+C1e800cdf2580845f,HACD,y2026plus,Recommendation,Public body,Other or mixed,Pending,L3,,T3
+C1ee84f868d6d9128,HACD,y2026plus,Driving systems,Individual or creator,Company or employer,Pending,L3,,T7
+C1ef528fa91cd01d5,HACD,y2026plus,Synthetic media,Individual or creator,Company or employer,Pending,L1,,T2
+C1ef595247a69fee2,HACD,before2020,Automated assessment,Other or mixed,Public body,Plaintiff Won,L6,,T1
+C1f6ff281b3c5f327,HACD,y2020to22,Driving systems,Company or employer,Public body,Unknown,L6,,T6
+C1fad2132c9c96e62,China,unknown,Synthetic media,,,Unknown,L7,,T8
+C1fb27c63d515b4f2,HACD,y2026plus,Language models and assistants,Individual or creator,Company or employer,Pending,L3,,T7
+C201d9f3d8e6d13fa,HACD,y2024,Language models and assistants,Public body,Company or employer,Settled,L6,,T3
+C2043d1d7a9b53be9,China,y2020to22,Commerce and allocation,,,Unknown,L2,,T8
+C20712d9e11887950,HACD,y2020to22,Automated assessment,Public body,Company or employer,Settled,L6,,T3
+C209f92ea14925e57,HACD,before2020,Recommendation,Other or mixed,Company or employer,Dismissed,L4,,T1
+C20bdb0b8d8feba2b,China,y2025,Image or video generation,,,Unknown,L3,,T8
+C212887bbf5f89fd0,HACD,y2026plus,Language models and assistants,Public body,Company or employer,Pending,L6,,T4
+C222112f6d2feaa01,HACD,y2025,Recommendation,Company or employer,Company or employer,Pending,L2,,T3
+C22ef4bf1c09ae561,HACD,y2026plus,Image or video generation,Public body,Company or employer,Pending,L6,,T5
+C22fafe0f154563c2,HACD,y2025,Language models and assistants,Individual or creator,Company or employer,Pending,L1,,T2
+C2305f00c3a04ff00,HACD,y2025,Synthetic media,Other or mixed,Company or employer,Pending,L4,,T1
+C23695f41ab1e0ee6,HACD,before2020,Facial recognition,Individual or creator,Other or mixed,Settled,L1,,T2
+C236e66c32a35fb20,HACD,y2023,Language models and assistants,Individual or creator,Company or employer,Defendant Won,L3,,T7
+C23a73118064c83c6,HACD,y2020to22,Driving systems,Individual or creator,Company or employer,Settled,L2,,T3
+C23f34c4b1643bc5f,HACD,y2026plus,Other or unspecified,Individual or creator,Company or employer,Pending,L3,L1,T7
+C244a553d4672d79d,HACD,y2020to22,Driving systems,Public body,Other or mixed,Plaintiff Won,L7,,T6
+C24508424ca632fb8,HACD,y2026plus,Facial recognition,Individual or creator,Public body,Pending,L6,,T1
+C2454b665e539f1b5,HACD,y2024,Synthetic media,Public body,Company or employer,Settled,L6,,T5
+C245fcc2ab6b0a62a,China,unknown,Other or unspecified,,,Unknown,L7,,T5
+C24e7b1d03d033b9a,HACD,y2025,Language models and assistants,Public body,Company or employer,Pending,L6,,T4
+C25524a50ce16f799,HACD,before2020,Driving systems,Individual or creator,Company or employer,Unknown,L5,,T6
+C2561a494ab1ab5b0,HACD,y2020to22,Facial recognition,Individual or creator,Other or mixed,Dismissed,L1,,T2
+C25749a90b8878ca1,HACD,y2025,Facial recognition,Individual or creator,Company or employer,Pending,L1,,T2
+C25a5b5f0f63d5f3b,HACD,y2020to22,Recommendation,Public body,Company or employer,Pending,L2,,T4
+C25f206f52fa39e9a,HACD,y2026plus,Image or video generation,Individual or creator,Company or employer,Pending,L1,,T5
+C26102a0b238083d1,HACD,before2020,Automated assessment,Individual or creator,Public body,Settled,L6,,T1
+C261c3918ab702914,HACD,before2020,Other or unspecified,Other or mixed,Public body,Settled,L6,,T1
+C265cc63053e5fb79,HACD,y2024,Language models and assistants,Public body,Company or employer,Settled,L6,,T5
+C2665eca24fbeba6a,China,y2024,Other or unspecified,,,Unknown,L3,,T8
+C266ba771284d3e06,HACD,y2025,Driving systems,Company or employer,Public body,Withdrawn,L6,,T1
+C26c79f419dcde1ce,HACD,before2020,Facial recognition,Individual or creator,Other or mixed,Settled,L1,,T2
+C26d9e52fed4a9007,HACD,y2024,Recommendation,Public body,Company or employer,Pending,L6,,T4
+C271ea152b0d62190,HACD,y2020to22,Facial recognition,Public body,Company or employer,Settled,L6,,T2
+C2746fde827b3f97c,HACD,y2024,Recommendation,Public body,Company or employer,Pending,L6,,T4
+C2772c546b3ec2bff,China,unknown,Commerce and allocation,,,Unknown,L4,,T8
+C27aa6ed4a0daa01a,HACD,before2020,Automated assessment,Individual or creator,Public body,Plaintiff Won,L6,,T1
+C27d99ad402ab671f,HACD,y2026plus,Language models and assistants,Company or employer,Company or employer,Pending,L5,,T7
+C27f138853ddef5db,HACD,y2025,Facial recognition,Public body,Company or employer,Dismissed,L6,,T2
+C280156ae5ad380f1,HACD,y2024,Recommendation,Public body,Company or employer,Pending,L6,,T4
+C28287775afa333b4,HACD,y2025,Content assessment,Individual or creator,Other or mixed,Plaintiff Won,L2,,T1
+C28488f2fc351eb74,HACD,y2020to22,Commerce and allocation,Public body,Company or employer,Plaintiff Won,L6,,T3
+C288b3d9d9d4dff81,China,y2020to22,Recommendation,,,Unknown,L1,,T8
+C289e0e99533d40d9,HACD,y2024,Facial recognition,Individual or creator,Company or employer,Pending,L2,,T3
+C28b84a14fbd67d12,HACD,y2020to22,Recommendation,Individual or creator,Company or employer,Pending,L5,,T4
+C291814bf7fb2b7cf,HACD,y2020to22,Automated assessment,Individual or creator,Company or employer,Pending,L1,,T1
+C293998102edce89b,HACD,before2020,Automated assessment,Other or mixed,Public body,Plaintiff Won,L6,,T1
+C29b2a7afdce0ee0d,HACD,y2026plus,Language models and assistants,Public body,Company or employer,Pending,L6,,T4
+C29c45041057d4e8f,HACD,y2023,Language models and assistants,Individual or creator,Company or employer,Defendant Won,L1,,T1
+C29cf44de77b09f2e,HACD,y2024,Recommendation,Public body,Company or employer,Pending,L6,,T4
+C2a7a1a403cadc0b0,HACD,y2025,Language models and assistants,Individual or creator,Company or employer,Settled,L1,,T4
+C2a879a58e6c4f739,HACD,y2026plus,Synthetic media,Public body,Other or mixed,Pending,L7,,T5
+C2a9039574dcc72c0,HACD,y2025,Language models and assistants,Public body,Other or mixed,Pending,L7,,T3
+C2aaf7f9c711d3bbb,HACD,y2023,Automated assessment,Individual or creator,Company or employer,Pending,L1,,T1
+C2b1b6b6070ed232b,HACD,before2020,Automated assessment,Individual or creator,Public body,Defendant Won,L6,,T1
+C2b21d07f9485675b,HACD,y2024,Language models and assistants,Public body,Company or employer,Settled,L6,,T3
+C2b37f84a3788545b,HACD,y2023,Facial recognition,Individual or creator,Public body,Dismissed,L6,,T8
+C2b4842ca45fa7ee3,China,unknown,Image or video generation,,,Unknown,L3,,T8
+C2b5bdc66d8507d38,HACD,y2024,Driving systems,Company or employer,Other or mixed,Pending,L2,,T6
+C2b6a18493484c55c,HACD,y2024,Synthetic media,Individual or creator,Company or employer,Pending,L1,,T5
+C2b761c28b6ffc290,China,y2024,Synthetic media,,,Unknown,L1,,T8
+C2b764e0cdb29d3ce,HACD,y2023,Driving systems,Individual or creator,Company or employer,Unknown,L5,,T6
+C2b776396385e233d,China,unknown,Other or unspecified,,,Unknown,L7,,T8
+C2bf85a41eaf17e72,HACD,y2026plus,Image or video generation,Individual or creator,Company or employer,Pending,L3,,T7
+C2c51c10c88bd76a6,HACD,y2025,Synthetic media,Other or mixed,Company or employer,Pending,L4,,T1
+C2c72be8dbaaf4d19,China,unknown,Facial recognition,,,Unknown,L1,,T8
+C2c7a0880a57620c6,HACD,y2024,Image or video generation,Individual or creator,Other or mixed,Pending,L5,,T5
+C2c8a5782c57d3937,HACD,y2020to22,Automated assessment,Individual or creator,Public body,Defendant Won,L6,,T1
+C2d05b6494ac006b3,HACD,y2020to22,Facial recognition,Public body,Other or mixed,Pending,L7,,T3
+C2d1decde29ee97bf,HACD,before2020,Driving systems,Individual or creator,Company or employer,Dismissed,L5,,T6
+C2d582ae46065be30,HACD,y2025,Language models and assistants,Public body,Company or employer,Pending,L6,,T3
+C2d7ce8e12d68abda,HACD,y2023,Facial recognition,Individual or creator,Company or employer,Pending,L1,,T2
+C2dbeb3883272afcd,HACD,y2025,Language models and assistants,Public body,Company or employer,Pending,L6,,T3
+C2e94c6e62afa6b41,HACD,y2025,Language models and assistants,Individual or creator,Company or employer,Pending,L5,,T4
+C2eb2cf4aaf5814d8,HACD,y2020to22,Driving systems,Individual or creator,Company or employer,Dismissed,L5,,T6
+C2ef76ff663050fb9,HACD,y2025,Language models and assistants,Individual or creator,Company or employer,Settled,L2,,T3
+C2f5e3f836ab48365,HACD,y2023,Language models and assistants,Individual or creator,Company or employer,Pending,L1,,T2
+C2f607041e267dc30,HACD,y2025,Recommendation,Public body,Company or employer,Settled,L6,,T3
+C2f6d82ceb57e7e64,HACD,y2023,Automated assessment,Individual or creator,Company or employer,Pending,L2,,T1
+C2f8a83a94d708ed0,China,unknown,Other or unspecified,,,Unknown,L2,,T8
+C2f920e06eebec0c3,HACD,y2026plus,Other or unspecified,Company or employer,Company or employer,Pending,L3,,T7
+C2f9289d6d6fce1d7,HACD,y2026plus,Facial recognition,Individual or creator,Company or employer,Pending,L1,,T2
+C2fe2fc748814c149,HACD,y2020to22,Recommendation,Public body,Other or mixed,Defendant Won,L7,,T3
+C3000385e99b7467f,HACD,before2020,Automated assessment,Individual or creator,Company or employer,Settled,L1,,T3
+C302d354fe8428e01,HACD,y2024,Language models and assistants,Individual or creator,Company or employer,Pending,L3,,T7
+C304debd7368d9f20,HACD,y2020to22,Facial recognition,Individual or creator,Other or mixed,Plaintiff Won,L6,,T1
+C305be1d0d8e6de5c,HACD,y2025,Content assessment,Individual or creator,Other or mixed,Pending,L2,,T1
+C30eeb9ba65e1e3df,HACD,y2025,Language models and assistants,Company or employer,Company or employer,Dismissed,L3,,T7
+C3123e82bf70dfb45,HACD,y2024,Facial recognition,Individual or creator,Company or employer,Pending,L1,,T2
+C3136246ae99bc638,HACD,before2020,Automated assessment,Other or mixed,Company or employer,Plaintiff Won,L1,,T1
+C31971884f3bb790b,HACD,y2026plus,Facial recognition,Public body,Company or employer,Settled,L6,,T2
+C32827a8640ce4a98,HACD,y2020to22,Facial recognition,Individual or creator,Company or employer,Withdrawn,L4,,T2
+C329601114fe0d68f,HACD,before2020,Automated assessment,Individual or creator,Public body,Defendant Won,L7,,T1
+C329e21291bfb8b23,HACD,y2026plus,Image or video generation,Individual or creator,Company or employer,Pending,L3,,T7
+C329f76b822d89101,HACD,y2026plus,Driving systems,Public body,Company or employer,Pending,L6,,T6
+C32b31520b83713d1,HACD,y2024,Other or unspecified,Other or mixed,Company or employer,Pending,L6,,T1
+C32cde0daad8c545e,HACD,y2024,Content assessment,Public body,Other or mixed,Defendant Won,L7,,T6
+C33447b7848d2ce78,HACD,y2024,Other or unspecified,Company or employer,Company or employer,Pending,L3,,T7
+C3347b856f1736442,HACD,y2023,Language models and assistants,Individual or creator,Company or employer,Defendant Won,L3,,T7
+C33832f3c59fac454,HACD,before2020,Facial recognition,Public body,Company or employer,Settled,L6,,T2
+C33c6779afbd6dcdc,HACD,y2025,Language models and assistants,Public body,Company or employer,Settled,L6,,T3
+C34141790ed446342,HACD,y2026plus,Language models and assistants,Individual or creator,Company or employer,Pending,L3,,T7
+C343d880307b27bb8,HACD,before2020,Automated assessment,Individual or creator,Public body,Plaintiff Won,L6,,T1
+C34849bb1ff18cade,HACD,before2020,Facial recognition,Individual or creator,Other or mixed,Unknown,L1,,T2
+C34e81936aec122e8,HACD,y2024,Synthetic media,Public body,Other or mixed,Plaintiff Won,L6,,T1
+C351a69da3afe74b2,HACD,y2023,Facial recognition,Individual or creator,Company or employer,Pending,L1,,T2
+C3537f8c2ef32fe0c,HACD,y2025,Language models and assistants,Company or employer,Company or employer,Pending,L3,L1,T7
+C3542cad44d6e3703,HACD,y2024,Facial recognition,Individual or creator,Company or employer,Pending,L1,,T2
+C3543ba1f708838dd,HACD,y2024,Recommendation,Public body,Company or employer,Pending,L6,,T4
+C3573cc2bf57820d9,HACD,y2025,Synthetic media,Public body,Other or mixed,Plaintiff Won,L7,,T5
+C35b25ab004ffb98f,HACD,before2020,Automated assessment,Individual or creator,Public body,Settled,L6,,T1
+C35caf181809ed0ae,HACD,y2024,Other or unspecified,Public body,Company or employer,Pending,L6,,T3
+C35e6fd08bd5b9e28,China,y2020to22,Facial recognition,,,Unknown,L7,L1,T8
+C3613bfb674414436,HACD,y2020to22,Automated assessment,Company or employer,Company or employer,Settled,L3,,T1
+C3614b4df89349122,HACD,y2025,Language models and assistants,Company or employer,Other or mixed,Pending,L3,,T6
+C36265d6f7ce7e26f,HACD,before2020,Facial recognition,Individual or creator,Company or employer,Settled,L1,,T2
+C36907fb86e59e1e3,HACD,y2020to22,Automated assessment,Public body,Company or employer,Settled,L6,,T3
+C36a93729f109fbcf,HACD,y2024,Language models and assistants,Other or mixed,Company or employer,Pending,L3,,T7
+C36bdfca2cfb28860,HACD,y2025,Synthetic media,Public body,Company or employer,Pending,L6,,T3
+C370839e6b9902879,HACD,y2026plus,Synthetic media,Individual or creator,Company or employer,Pending,L1,,T2
+C373946eb37cba4dc,HACD,y2023,Driving systems,Individual or creator,Company or employer,Unknown,L5,,T6
+C378e5917b2010ba0,HACD,y2025,Synthetic media,Individual or creator,Company or employer,Pending,L1,,T5
+C37a121075dec3b4e,HACD,y2020to22,Automated assessment,Individual or creator,Public body,Plaintiff Won,L6,,T1
+C387aeba5db19e051,HACD,before2020,Automated assessment,Other or mixed,Public body,Unknown,L4,,T1
+C39169a7435972d6f,HACD,before2020,Automated assessment,Other or mixed,Public body,Settled,L6,,T1
+C39498e57684ab1dd,HACD,y2025,Image or video generation,Public body,Other or mixed,Pending,L7,,T5
+C3a06a95fc386c249,HACD,y2026plus,Facial recognition,Public body,Company or employer,Settled,L6,,T3
+C3a420dfdb9da6f7d,HACD,before2020,Recommendation,Other or mixed,Company or employer,Plaintiff Won,L4,,T1
+C3aa95aac6ac28e24,HACD,before2020,Automated assessment,Individual or creator,Other or mixed,Defendant Won,L2,,T1
+C3ad72406b327ccc9,HACD,y2024,Other or unspecified,Company or employer,Company or employer,Pending,L3,,T7
+C3aec589eda0d0d80,HACD,y2020to22,Facial recognition,Individual or creator,Company or employer,Settled,L1,,T2
+C3b03a05d2f5866c8,HACD,before2020,Language models and assistants,Other or mixed,Other or mixed,Defendant Won,L3,,T7
+C3b0bf04814ee5fff,HACD,y2024,Commerce and allocation,Public body,Company or employer,Settled,L6,,T3
+C3b4d83839c91597b,HACD,y2023,Language models and assistants,Individual or creator,Company or employer,Pending,L3,,T7
+C3b5a610d52f9c9b2,HACD,y2025,Image or video generation,Public body,Other or mixed,Plaintiff Won,L7,,T5
+C3bc29dae6ca05522,HACD,before2020,Facial recognition,Individual or creator,Company or employer,Settled,L1,,T2
+C3be4e756f2b821b5,HACD,y2024,Facial recognition,Individual or creator,Company or employer,Pending,L1,,T2
+C3c396871eeffb50b,HACD,y2026plus,Facial recognition,Public body,Company or employer,Settled,L6,,T2
+C3c619c8a9dc63fc3,HACD,y2024,Language models and assistants,Public body,Company or employer,Settled,L6,,T3
+C3d3534494bb642cf,China,y2026plus,Driving systems,Public body,Individual or creator,Convicted,L7,,T6
+C3db9f292159e04e9,HACD,y2024,Other or unspecified,Public body,Company or employer,Pending,L6,,T3
+C3ddbe80e6f9f70a0,HACD,y2024,Language models and assistants,Individual or creator,Company or employer,Pending,L3,,T7
+C3e4e45ea1397da0c,HACD,y2025,Driving systems,Public body,Other or mixed,Pending,L7,,T6
+C3e81fc29b44175e1,HACD,y2026plus,Synthetic media,Public body,Other or mixed,Pending,L7,,T5
+C3e9c6208d8b1fb79,HACD,y2024,Driving systems,Public body,Other or mixed,Unknown,L7,,T5
+C3eb834fd1496e54b,HACD,y2020to22,Driving systems,Public body,Company or employer,Settled,L6,,T6
+C3eb95b4d91d64e73,HACD,y2026plus,Language models and assistants,Individual or creator,Company or employer,Pending,L1,,T2
+C3ebcdc93aa7570a9,HACD,y2024,Image or video generation,Individual or creator,Other or mixed,Pending,L1,,T5
+C3f462b71b862e6ce,HACD,y2025,Driving systems,Public body,Company or employer,Settled,L6,,T6
+C3f6ae898a700b60e,HACD,y2024,Language models and assistants,Individual or creator,Company or employer,Pending,L3,,T7
+C3f83bc85e16ea4d9,HACD,y2026plus,Language models and assistants,Public body,Company or employer,Pending,L6,,T4
+C3fca9229cdea48d0,HACD,before2020,Facial recognition,Individual or creator,Company or employer,Settled,L1,,T2
+C3fce8ba445f8bddc,HACD,y2025,Image or video generation,Company or employer,Company or employer,Pending,L3,,T7
+C3feba408eb86633f,China,y2020to22,Facial recognition,,,Unknown,L6,,T1
+C400cbcec4345a152,HACD,y2025,Synthetic media,Individual or creator,Company or employer,Pending,L1,,T5
+C4037b9ff4a32ee90,HACD,y2023,Automated assessment,Public body,Company or employer,Pending,L6,,T3
+C40a89c5355c571f2,HACD,y2020to22,Facial recognition,Individual or creator,Company or employer,Settled,L1,,T2
+C412bad624ff9ba15,HACD,y2024,Recommendation,Public body,Company or employer,Pending,L6,,T4
+C413349243e2c9821,China,unknown,Automated assessment,,,Unknown,L1,,T8
+C414e25377a58409a,HACD,y2026plus,Synthetic media,Individual or creator,Company or employer,Pending,L1,,T2
+C41594c0d4ac210ee,HACD,y2023,Recommendation,Other or mixed,Company or employer,Settled,L5,,T4
+C41b9a80603a4d7d7,HACD,y2024,Image or video generation,Individual or creator,Public body,Pending,L3,,T5
+C420b1dfe8c1495f6,HACD,y2020to22,Language models and assistants,Individual or creator,Other or mixed,Pending,L8,,T4
+C42c114fe2b194a45,HACD,y2024,Recommendation,Public body,Company or employer,Pending,L6,,T4
+C42d84f5abf89f515,HACD,y2020to22,Driving systems,Individual or creator,Company or employer,Settled,L5,,T6
+C42e623a7d0440b9e,HACD,y2025,Driving systems,Individual or creator,Company or employer,Pending,L5,,T6
+C42e68f0d7d5c7e65,HACD,y2026plus,Language models and assistants,Individual or creator,Company or employer,Pending,L5,,T4
+C4303f1a2a6727acd,HACD,y2025,Recommendation,Public body,Company or employer,Pending,L6,,T4
+C433c6109e70fa413,China,unknown,Other or unspecified,,,Unknown,L1,,T8
+C43ac55ce6a7ee4f5,HACD,y2025,Language models and assistants,Public body,Company or employer,Pending,L6,,T3
+C43ead0a980582966,HACD,y2026plus,Language models and assistants,Public body,Company or employer,Pending,L7,,T6
+C440ab5a95d2fba4f,HACD,y2025,Synthetic media,Individual or creator,Company or employer,Pending,L4,,T5
+C449c798fe674ef7b,HACD,y2025,Driving systems,Individual or creator,Company or employer,Pending,L5,,T6
+C44a12c7b5140e65b,HACD,y2023,Automated assessment,Individual or creator,Company or employer,Pending,L1,,T3
+C44d69197962543b6,HACD,before2020,Automated assessment,Individual or creator,Public body,Plaintiff Won,L6,,T1
+C44da94661d3a2cce,HACD,y2026plus,Automated assessment,Individual or creator,Company or employer,Pending,L2,,T3
+C44e7569ca2921739,HACD,y2025,Image or video generation,Individual or creator,Company or employer,Pending,L3,,T7
+C452393d8126fe419,HACD,before2020,Automated assessment,Individual or creator,Public body,Defendant Won,L7,,T1
+C453b5b753922e072,HACD,y2025,Language models and assistants,Individual or creator,Company or employer,Pending,L3,,T7
+C45b6a05d4fb9848f,HACD,y2024,Facial recognition,Individual or creator,Company or employer,Settled,L1,,T2
+C45ea67c30bddcbc6,HACD,y2026plus,Driving systems,Public body,Company or employer,Settled,L6,,T6
+C45fd16216d446098,HACD,y2023,Other or unspecified,Other or mixed,Company or employer,Pending,L4,,T1
+C462fe81ad01182c9,HACD,y2024,Driving systems,Public body,Company or employer,Settled,L6,,T6
+C4633721e278fe48d,China,y2023,Synthetic media,,,Unknown,L1,,T8
+C463dffb50278773d,HACD,y2024,Language models and assistants,Individual or creator,Company or employer,Pending,L3,,T7
+C46440a443d015c00,HACD,y2026plus,Synthetic media,Public body,Other or mixed,Pending,L7,,T5
+C464c2b4b584288a4,HACD,y2023,Facial recognition,Individual or creator,Company or employer,Settled,L1,,T2
+C465db76a2ea80802,HACD,before2020,Automated assessment,Other or mixed,Other or mixed,Settled,L4,,T1
+C465df3592293a401,HACD,y2020to22,Facial recognition,Individual or creator,Company or employer,Pending,L1,,T2
+C46aa4b85158e8324,HACD,y2020to22,Recommendation,Public body,Company or employer,Settled,L6,,T1
+C46d969b3ec83cd04,China,y2024,Synthetic media,,,Unknown,L1,,T8
+C473430a886239a0b,HACD,y2020to22,Language models and assistants,Individual or creator,Public body,Pending,L8,,T4
+C4735611703948a74,China,y2024,Synthetic media,,,Unknown,L1,,T8
+C47bbba2518c1b65a,HACD,y2023,Synthetic media,Individual or creator,Company or employer,Pending,L1,,T5
+C484a993d8436235f,HACD,y2023,Image or video generation,Public body,Other or mixed,Plaintiff Won,L7,,T5
+C484caecea4757238,HACD,y2024,Automated assessment,Individual or creator,Company or employer,Pending,L5,,T4
+C4881be0fc5192c5f,HACD,y2026plus,Language models and assistants,Public body,Other or mixed,Pending,L6,,T3
+C48897293865205b1,HACD,y2020to22,Driving systems,Individual or creator,Company or employer,Pending,L5,,T6
+C488b1f5896c02dc5,HACD,y2024,Automated assessment,Public body,Company or employer,Pending,L2,,T1
+C48986d786e587748,HACD,y2020to22,Driving systems,Individual or creator,Company or employer,Settled,L5,,T6
+C48b59810441a37ae,HACD,y2020to22,Facial recognition,Individual or creator,Other or mixed,Unknown,L1,,T2
+C4960832a5ac48cb3,HACD,y2024,Language models and assistants,Individual or creator,Company or employer,Dismissed,L2,,T3
+C496399a90e27f5ee,HACD,before2020,Automated assessment,Individual or creator,Public body,Defendant Won,L7,,T1
+C4974cd464aaadf31,HACD,y2025,Facial recognition,Individual or creator,Company or employer,Pending,L1,,T2
+C4a748257269540c5,HACD,y2025,Synthetic media,Individual or creator,Company or employer,Pending,L1,,T2
+C4a7da001a3a649a6,HACD,y2024,Image or video generation,Public body,Other or mixed,Pending,L7,,T5
+C4ac95009afb5e268,HACD,before2020,Facial recognition,Individual or creator,Public body,Unknown,L6,,T8
+C4acf3211d8cd2946,HACD,y2026plus,Language models and assistants,Individual or creator,Company or employer,Pending,L5,,T4
+C4ad35f5c0db35e16,HACD,y2024,Synthetic media,Other or mixed,Public body,Plaintiff Won,L6,,T5
+C4b314fa9767b9260,HACD,y2026plus,Automated assessment,Company or employer,Company or employer,Pending,L3,,T7
+C4b3557a4be152814,HACD,y2020to22,Facial recognition,Public body,Other or mixed,Plaintiff Won,L7,,T3
+C4b497b6d706f9490,HACD,y2020to22,Automated assessment,Public body,Company or employer,Settled,L6,,T3
+C4b84bd2ebe706b20,HACD,y2024,Automated assessment,Other or mixed,Company or employer,Pending,L6,,T1
+C4b9f40bf9bca5a51,HACD,y2025,Other or unspecified,Other or mixed,Company or employer,Pending,L4,,T1
+C4bca1d13ff79689c,HACD,y2024,Synthetic media,Individual or creator,Public body,Plaintiff Won,L6,,T5
+C4be31e55a68289a5,HACD,y2025,Facial recognition,Public body,Company or employer,Dismissed,L6,,T2
+C4c12f1ee5b975df9,HACD,y2025,Synthetic media,Individual or creator,Company or employer,Pending,L1,,T2
+C4c5271a44cd1535b,China,y2024,Synthetic media,,,Unknown,L1,,T8
+C4c755c7e14aaf5e1,HACD,before2020,Automated assessment,Individual or creator,Public body,Plaintiff Won,L6,,T1
+C4c85db3006c541f3,HACD,y2025,Recommendation,Public body,Company or employer,Pending,L6,,T4
+C4cb2a3107ad1b98a,HACD,y2026plus,Language models and assistants,Individual or creator,Company or employer,Pending,L5,,T4
+C4d516cb33c92ceea,HACD,y2025,Language models and assistants,Other or mixed,Company or employer,Pending,L3,,T7
+C4d6d31f925b39687,HACD,y2023,Facial recognition,Individual or creator,Public body,Settled,L6,,T8
+C4d7c173608c473a0,HACD,y2024,Synthetic media,Public body,Company or employer,Settled,L6,,T5
+C4da1e6ecf7bacdf8,HACD,y2025,Recommendation,Individual or creator,Company or employer,Pending,L1,,T2
+C4da70c2bb6156e74,HACD,y2026plus,Commerce and allocation,Public body,Company or employer,Pending,L6,,T3
+C4e2454e24475743f,HACD,before2020,Automated assessment,Individual or creator,Company or employer,Settled,L1,,T3
+C4e53bcb8b60b5c41,HACD,y2025,Facial recognition,Individual or creator,Public body,Pending,L6,,T8
+C4e91116e29c2aab5,HACD,before2020,Facial recognition,Individual or creator,Other or mixed,Unknown,L1,,T2
+C4ea629653208cff9,HACD,before2020,Automated assessment,Other or mixed,Public body,Settled,L4,L6,T1
+C4ed21e52918fe5fa,HACD,y2025,Driving systems,Public body,Company or employer,Settled,L6,,T6
+C4f3e0341fd05c053,HACD,y2023,Facial recognition,Public body,Other or mixed,Plaintiff Won,L7,,T8
+C4f51e1550386a82b,HACD,y2023,Facial recognition,Individual or creator,Company or employer,Settled,L4,,T1
+C4f67e87defdd154c,HACD,y2023,Language models and assistants,Individual or creator,Company or employer,Defendant Won,L3,,T7
+C4f86f0bdf28b5961,China,y2025,Synthetic media,,,Unknown,L1,,T8
+C4fa0c8727b723a9d,HACD,y2023,Driving systems,Company or employer,Company or employer,Settled,L3,,T6
+C4fcdb00fad6a260a,HACD,y2024,Image or video generation,Individual or creator,Company or employer,Withdrawn,L2,,T7
+C4fe99f78f4d45c75,HACD,y2025,Synthetic media,Company or employer,Other or mixed,Pending,L1,,T5
+C501643a25ed8a68e,HACD,before2020,Automated assessment,Individual or creator,Public body,Plaintiff Won,L6,,T1
+C508895d984fbd388,HACD,y2023,Recommendation,Individual or creator,Company or employer,Pending,L3,,T3
+C50c402b8727f1408,HACD,y2020to22,Facial recognition,Public body,Company or employer,Dismissed,L6,,T2
+C50cc10f59eb6b13d,HACD,y2023,Automated assessment,Individual or creator,Other or mixed,Pending,L2,,T1
+C50cf4516ac6801c4,HACD,before2020,Automated assessment,Public body,Other or mixed,Defendant Won,L7,,T3
+C50f221aa567b8fbd,HACD,y2020to22,Facial recognition,Individual or creator,Company or employer,Defendant Won,L1,,T2
+C51663052b0186d05,HACD,y2024,Image or video generation,Individual or creator,Public body,Pending,L3,,T5
+C516e7af7cabe4b07,HACD,y2026plus,Facial recognition,Individual or creator,Other or mixed,Pending,L1,,T2
+C5184d1bf51c71f4b,HACD,y2024,Facial recognition,Individual or creator,Company or employer,Pending,L1,,T8
+C5199fc85b7d5d08f,HACD,y2023,Recommendation,Other or mixed,Company or employer,Pending,L5,,T4
+C51b44d07ade85aa4,HACD,y2024,Facial recognition,Individual or creator,Company or employer,Settled,L1,,T2
+C51c43923425bbfed,HACD,y2025,Language models and assistants,Individual or creator,Other or mixed,Pending,L1,,T2
+C52026c5721419fdc,HACD,y2026plus,Language models and assistants,Individual or creator,Company or employer,Pending,L1,,T7
+C5214e0a3360d08bb,HACD,before2020,Automated assessment,Individual or creator,Public body,Settled,L6,,T1
+C52c2afd8352af604,HACD,y2025,Language models and assistants,Other or mixed,Company or employer,Pending,L3,,T7
+C52ce5a66f1245f84,HACD,y2025,Language models and assistants,Public body,Company or employer,Pending,L6,,T4
+C530a03e0d35239f0,HACD,y2025,Recommendation,Public body,Company or employer,Pending,L3,,T3
+C53175a7bc0b4043f,HACD,y2020to22,Recommendation,Individual or creator,Company or employer,Pending,L5,,T4
+C531d7f979981962d,HACD,y2026plus,Image or video generation,Public body,Company or employer,Pending,L6,,T5
+C531e2eb7aeaa87c1,HACD,y2020to22,Driving systems,Individual or creator,Company or employer,Settled,L5,,T6
+C5407bd05672aafaa,HACD,y2025,Language models and assistants,Other or mixed,Company or employer,Pending,L3,,T7
+C543c41e8aa86697a,HACD,y2024,Image or video generation,Individual or creator,Company or employer,Withdrawn,L3,,T7
+C54e5ba6aa6f717a7,HACD,y2025,Facial recognition,Individual or creator,Public body,Pending,L6,,T8
+C55d0aa2a0a9e997c,HACD,y2020to22,Facial recognition,Individual or creator,Public body,Pending,L6,,T8
+C5629b4bcfa36679a,HACD,y2020to22,Other or unspecified,Individual or creator,Company or employer,Pending,L3,,T7
+C566bdeb02432f700,HACD,y2023,Other or unspecified,Individual or creator,Other or mixed,Settled,L1,,T1
+C5698a199b1b2cb22,HACD,before2020,Automated assessment,Individual or creator,Public body,Settled,L6,,T1
+C56a192b11fe582f7,HACD,y2020to22,Recommendation,Individual or creator,Company or employer,Pending,L5,L2,T4
+C56b0a8da8799b217,HACD,y2025,Language models and assistants,Individual or creator,Company or employer,Pending,L3,,T7
+C56d01a1473e8e1aa,HACD,y2020to22,Facial recognition,Individual or creator,Company or employer,Pending,L1,,T2
+C56fb50b64cb38bce,HACD,y2024,Language models and assistants,Individual or creator,Company or employer,Pending,L3,,T7
+C57d69333f59ed037,HACD,before2020,Automated assessment,Individual or creator,Public body,Plaintiff Won,L4,,T1
+C5846d96b5a4a09f5,HACD,y2023,Facial recognition,Individual or creator,Other or mixed,Dismissed,L1,,T2
+C58bf41631a5a68b6,HACD,before2020,Driving systems,Individual or creator,Company or employer,Settled,L2,,T6
+C58bf84d3e433f0a7,HACD,before2020,Automated assessment,Public body,Company or employer,Settled,L6,,T3
+C58d76273321f4622,HACD,y2020to22,Facial recognition,Individual or creator,Public body,Pending,L6,,T8
+C58d9998fcc6209af,HACD,y2025,Image or video generation,Public body,Other or mixed,Plaintiff Won,L7,,T5
+C58e415ff7df8f9bd,HACD,y2023,Image or video generation,Public body,Other or mixed,Plaintiff Won,L7,,T5
+C593b03b0153ab730,HACD,y2026plus,Recommendation,Individual or creator,Company or employer,Pending,L5,,T4
+C599090a8cc080fbc,HACD,y2020to22,Facial recognition,Individual or creator,Company or employer,Settled,L1,,T2
+C599dca3b3ee2e2c8,HACD,y2024,Other or unspecified,Public body,Company or employer,Settled,L6,,T3
+C59c69ef16ef55886,HACD,y2023,Facial recognition,Individual or creator,Company or employer,Dismissed,L1,,T2
+C59d2c4c7d748f929,HACD,y2024,Recommendation,Public body,Company or employer,Pending,L6,,T4
+C5a524dcec9e85939,HACD,y2025,Recommendation,Public body,Company or employer,Pending,L6,,T4
+C5a7dc65e140ae137,HACD,before2020,Automated assessment,Individual or creator,Public body,Plaintiff Won,L6,,T1
+C5aaafe1031ec5ae8,HACD,y2024,Other or unspecified,Other or mixed,Company or employer,Pending,L1,,T1
+C5ac773be6683ed75,HACD,y2025,Language models and assistants,Individual or creator,Other or mixed,Pending,L1,,T2
+C5ac9025a55dca2cd,HACD,y2024,Language models and assistants,Company or employer,Company or employer,Pending,L3,,T7
+C5aca5bbc07aff603,HACD,y2026plus,Synthetic media,Public body,Other or mixed,Pending,L7,,T5
+C5b2078364f539b1c,HACD,y2020to22,Facial recognition,Individual or creator,Company or employer,Pending,L1,,T2
+C5b2e67250a17c247,HACD,y2025,Other or unspecified,Individual or creator,Company or employer,Pending,L3,,T7
+C5b2fa1b9a4482ada,HACD,before2020,Automated assessment,Other or mixed,Public body,Dismissed,L4,,T1
+C5b5053ef5fd2af02,HACD,y2026plus,Language models and assistants,Public body,Company or employer,Pending,L6,,T4
+C5b931f983a43e523,HACD,y2020to22,Automated assessment,Individual or creator,Public body,Defendant Won,L3,,T1
+C5b9632e14b2dbc59,HACD,y2024,Facial recognition,Public body,Other or mixed,Pending,L7,,T8
+C5b9c9397475821c2,HACD,y2023,Recommendation,Public body,Company or employer,Settled,L6,,T3
+C5bcec0067d41b681,HACD,y2023,Language models and assistants,Other or mixed,Company or employer,Settled,L1,,T1
+C5c3922326e89918d,HACD,y2020to22,Driving systems,Individual or creator,Company or employer,Settled,L5,,T6
+C5c43a4e1765eae8f,HACD,before2020,Automated assessment,Individual or creator,Public body,Settled,L6,,T1
+C5c46fb03adf71484,HACD,y2025,Synthetic media,Individual or creator,Other or mixed,Settled,L1,,T5
+C5cc3efcdf85e7e34,HACD,before2020,Automated assessment,Public body,Other or mixed,Defendant Won,L7,,T3
+C5cc94fd16cb95444,HACD,y2023,Facial recognition,Individual or creator,Company or employer,Withdrawn,L1,,T2
+C5d6b69a20b7320b3,HACD,y2020to22,Driving systems,Individual or creator,Company or employer,Defendant Won,L5,L2,T6
+C5daa2bff2b33a0b3,HACD,y2025,Language models and assistants,Company or employer,Company or employer,Dismissed,L3,,T7
+C5dcda86544982b5a,HACD,before2020,Facial recognition,Individual or creator,Other or mixed,Unknown,L1,,T2
+C5de9da884ecf74dc,HACD,y2025,Automated assessment,Individual or creator,Public body,Pending,L6,,T1
+C5e0339dfdde9f060,HACD,y2026plus,Driving systems,Individual or creator,Company or employer,Pending,L5,,T6
+C5e43e3ddc7cd2964,HACD,before2020,Automated assessment,Public body,Other or mixed,Defendant Won,L7,,T1
+C5e5387fefeb61378,HACD,y2023,Automated assessment,Public body,Company or employer,Settled,L6,,T3
+C5ebd0f5dfe32d673,HACD,y2024,Commerce and allocation,Public body,Company or employer,Settled,L6,,T3
+C5ebf6527f268f317,HACD,y2020to22,Facial recognition,Individual or creator,Company or employer,Defendant Won,L1,,T2
+C5ef04f3607c4704d,HACD,y2025,Language models and assistants,Individual or creator,Company or employer,Pending,L5,,T4
+C5f0f34fa33ea3c1d,HACD,before2020,Automated assessment,Public body,Company or employer,Settled,L6,,T3
+C5f9015f1a5e0569a,HACD,y2024,Recommendation,Public body,Company or employer,Pending,L6,,T4
+C5fbe8175bac23fc4,HACD,y2025,Facial recognition,Individual or creator,Company or employer,Settled,L1,,T2
+C5fd9c6221bdf23ea,HACD,y2026plus,Synthetic media,Company or employer,Company or employer,Pending,L2,,T5
+C5fe90d14242e0c0f,HACD,y2025,Synthetic media,Individual or creator,Public body,Pending,L4,L1,T5
+C5fea0ee0fb74de2a,HACD,y2025,Language models and assistants,Public body,Company or employer,Pending,L6,,T3
+C5ff01b10e1925312,HACD,y2023,Recommendation,Public body,Company or employer,Pending,L6,,T4
+C60240ca5653522be,HACD,y2023,Facial recognition,Other or mixed,Public body,Pending,L6,,T1
+C60243a02d844dcc6,China,y2024,Synthetic media,,,Unknown,L1,,T8
+C608b406daadd5ae5,HACD,y2024,Language models and assistants,Public body,Other or mixed,Settled,L6,,T3
+C60cc8d829e1ec992,HACD,y2025,Driving systems,Public body,Company or employer,Settled,L6,,T6
+C60d1c3efa6f6b86c,HACD,y2025,Recommendation,Individual or creator,Company or employer,Pending,L5,,T4
+C612e92e5f0701e85,HACD,y2020to22,Content assessment,Public body,Other or mixed,Plaintiff Won,L7,,T6
+C61536c056199637d,HACD,y2023,Driving systems,Public body,Company or employer,Unknown,L6,,T6
+C617e578760cc6b19,HACD,y2025,Language models and assistants,Individual or creator,Company or employer,Pending,L5,,T4
+C61a6d0e29cfe9ff2,HACD,y2026plus,Language models and assistants,Individual or creator,Company or employer,Pending,L3,,T7
+C61bd3e6ff08e3c0e,HACD,y2026plus,Facial recognition,Individual or creator,Public body,Pending,L6,,T8
+C61d3c4dd83e51029,China,y2025,Driving systems,,,Unknown,L7,,T6
+C62032ccea8d275b0,HACD,y2026plus,Image or video generation,Individual or creator,Company or employer,Pending,L1,,T5
+C6217936314f55176,HACD,y2025,Language models and assistants,Individual or creator,Company or employer,Pending,L2,,T3
+C625b3347f7fddf50,China,y2023,Synthetic media,,,Unknown,L1,,T8
+C6325572e57328651,HACD,y2020to22,Facial recognition,Individual or creator,Company or employer,Pending,L1,,T2
+C632a83952be9f4b5,HACD,before2020,Facial recognition,Individual or creator,Company or employer,Settled,L1,,T2
+C634b64735d24d90b,HACD,y2025,Automated assessment,Public body,Company or employer,Settled,L6,,T3
+C637e87202421558b,HACD,y2020to22,Recommendation,Public body,Company or employer,Dismissed,L6,,T4
+C638975581e6240f3,HACD,y2023,Driving systems,Public body,Public body,Defendant Won,L6,,T1
+C63b3c4e9438c87ac,HACD,y2025,Language models and assistants,Public body,Company or employer,Pending,L6,,T4
+C63d12a268c9f6832,HACD,before2020,Automated assessment,Other or mixed,Public body,Plaintiff Won,L6,,T1
+C644d53a7bc0d1eb8,HACD,y2026plus,Image or video generation,Public body,Company or employer,Pending,L6,,T5
+C6483b33e6a56f5d0,HACD,y2026plus,Image or video generation,Public body,Company or employer,Pending,L6,,T5
+C64a7ad1f917302e7,HACD,y2025,Image or video generation,Individual or creator,Company or employer,Pending,L3,,T7
+C64af071963ad9f2b,HACD,y2023,Automated assessment,Individual or creator,Company or employer,Pending,L2,,T1
+C64c8be86c7751c12,China,unknown,Image or video generation,,,Unknown,L3,,T8
+C654c893ac44f37a1,HACD,y2026plus,Synthetic media,Public body,Company or employer,Settled,L6,,T3
+C65a688221c564dfd,HACD,y2025,Recommendation,Public body,Company or employer,Settled,L3,,T3
+C65dc247a91c03e63,HACD,y2024,Language models and assistants,Individual or creator,Company or employer,Settled,L3,,T7
+C66571702e4f19029,HACD,y2024,Commerce and allocation,Public body,Company or employer,Settled,L6,,T3
+C6699c99e80b6f4a7,HACD,y2026plus,Language models and assistants,Individual or creator,Company or employer,Pending,L5,,T4
+C66a07f0b4b67159c,HACD,y2024,Language models and assistants,Public body,Company or employer,Settled,L6,,T3
+C66d437a82a4704fc,HACD,y2020to22,Recommendation,Individual or creator,Company or employer,Settled,L2,,T3
+C6714a296aca438f7,HACD,before2020,Automated assessment,Individual or creator,Public body,Plaintiff Won,L6,,T1
+C67214a55715cf2bc,HACD,y2023,Automated assessment,Public body,Other or mixed,Plaintiff Won,L7,,T3
+C67247fac1cfa85c7,China,unknown,Facial recognition,,,Unknown,L1,,T8
+C672d7368e527aa0d,HACD,y2024,Language models and assistants,Public body,Other or mixed,Settled,L6,,T3
+C6750e6b8580c5a8f,HACD,y2026plus,Language models and assistants,Individual or creator,Company or employer,Pending,L2,,T3
+C676b37231ddf8897,HACD,y2024,Driving systems,Public body,Other or mixed,Pending,L7,,T6
+C676cb706d61a34bb,HACD,y2026plus,Synthetic media,Public body,Other or mixed,Pending,L7,,T5
+C676e3bb0e86b1060,HACD,y2024,Language models and assistants,Public body,Company or employer,Settled,L6,,T3
+C679b1131e7aee29c,HACD,y2025,Language models and assistants,Individual or creator,Company or employer,Pending,L1,,T7
+C67a52245037135e7,HACD,y2020to22,Facial recognition,Individual or creator,Company or employer,Dismissed,L1,,T2
+C67c9ac3b8a5e97ce,HACD,y2020to22,Other or unspecified,Company or employer,Company or employer,Dismissed,L3,,T1
+C67e414a23ee829ff,HACD,y2025,Facial recognition,Individual or creator,Other or mixed,Withdrawn,L1,,T2
+C67e92dd2d15cff7e,HACD,y2020to22,Language models and assistants,Individual or creator,Other or mixed,Plaintiff Won,L8,,T4
+C67f0f99c28e6a143,China,unknown,Synthetic media,,,Unknown,L1,,T8
+C67fbfdd0cc25c72e,HACD,before2020,Recommendation,Individual or creator,Company or employer,Defendant Won,L5,,T4
+C67fe75be534bec13,China,unknown,Synthetic media,,,Unknown,L1,,T8
+C6816a2e4af245d3b,HACD,y2025,Language models and assistants,Individual or creator,Company or employer,Withdrawn,L1,,T2
+C6864c0441d2c4020,China,y2023,Synthetic media,Individual or creator,Other or mixed,Unknown,L1,,T8
+C68a0ae8cd3c561ea,HACD,y2020to22,Facial recognition,Other or mixed,Company or employer,Pending,L1,,T2
+C68abf66a344cec12,HACD,y2026plus,Recommendation,Public body,Company or employer,Settled,L6,,T3
+C68c224906c9080aa,HACD,y2020to22,Facial recognition,Other or mixed,Public body,Settled,L6,,T2
+C68e3b2fc88c37aca,HACD,y2024,Other or unspecified,Company or employer,Company or employer,Settled,L3,,T7
+C68e706d7a7bff291,HACD,y2025,Language models and assistants,Other or mixed,Company or employer,Pending,L3,,T7
+C68e76b886b679828,HACD,before2020,Automated assessment,Other or mixed,Public body,Plaintiff Won,L4,L6,T1
+C692d217f3731aac6,HACD,y2020to22,Driving systems,Individual or creator,Company or employer,Unknown,L5,,T6
+C699e86e9d99a8b5f,HACD,y2020to22,Facial recognition,Individual or creator,Company or employer,Pending,L1,,T2
+C69c63dd1988dfb96,HACD,y2026plus,Language models and assistants,Other or mixed,Company or employer,Pending,L3,,T7
+C69d1a43469e9a8c5,HACD,before2020,Automated assessment,Public body,Company or employer,Plaintiff Won,L6,,T1
+C6a2a6ec1e5cedf93,HACD,before2020,Driving systems,Company or employer,Company or employer,Settled,L3,,T3
+C6a5b8b7fdfffd1b4,HACD,y2026plus,Image or video generation,Individual or creator,Company or employer,Pending,L1,,T5
+C6a6b138f789336ed,HACD,y2020to22,Other or unspecified,Individual or creator,Company or employer,Dismissed,L2,,T2
+C6a9131f39ce35152,HACD,y2026plus,Synthetic media,Individual or creator,Company or employer,Pending,L1,,T5
+C6aa253dde0b82bec,HACD,y2025,Recommendation,Public body,Company or employer,Pending,L3,,T3
+C6ab253f6fa61e187,HACD,y2023,Automated assessment,Public body,Company or employer,Settled,L6,,T3
+C6b01154f75dcf963,HACD,y2025,Language models and assistants,Individual or creator,Company or employer,Pending,L5,,T4
+C6ba8c18897be0282,HACD,y2020to22,Automated assessment,Individual or creator,Company or employer,Settled,L1,,T3
+C6bf4fa114ae3aade,HACD,before2020,Driving systems,Public body,Company or employer,Plaintiff Won,L7,,T6
+C6c12fa686d0fafac,HACD,y2026plus,Synthetic media,Individual or creator,Company or employer,Pending,L1,,T5
+C6c4d0f44f2d60836,HACD,y2025,Language models and assistants,Public body,Company or employer,Settled,L6,,T3
+C6c79de9a2c156265,China,unknown,Image or video generation,,,Unknown,L3,,T8
+C6c9c2dd6e4891b08,HACD,y2023,Recommendation,Public body,Company or employer,Pending,L6,,T4
+C6cb48efabcc671d6,HACD,y2025,Language models and assistants,Individual or creator,Other or mixed,Pending,L6,,T7
+C6cc69e9d148a6cf0,HACD,y2020to22,Driving systems,Public body,Other or mixed,Settled,L6,,T3
+C6cd42dcaa3128500,HACD,y2025,Synthetic media,Individual or creator,Other or mixed,Settled,L1,,T5
+C6ce675e062a38f9a,HACD,y2025,Language models and assistants,Public body,Other or mixed,Pending,L6,,T3
+C6cee9bf64c4a6c92,HACD,y2023,Automated assessment,Public body,Company or employer,Settled,L6,,T3
+C6d040021ed669eff,HACD,y2023,Facial recognition,Individual or creator,Company or employer,Pending,L1,,T2
+C6d076964a3b1ed20,HACD,y2020to22,Facial recognition,Individual or creator,Other or mixed,Settled,L1,,T2
+C6d5482e8e9c9f7a9,HACD,y2024,Language models and assistants,Individual or creator,Company or employer,Pending,L2,,T7
+C6e1e243f10074d5c,HACD,y2020to22,Facial recognition,Individual or creator,Company or employer,Settled,L1,,T2
+C6e3acf1d360d96d3,HACD,y2025,Image or video generation,Other or mixed,Company or employer,Pending,L3,,T5
+C6e6d4d1c35cef96a,HACD,before2020,Driving systems,Company or employer,Company or employer,Settled,L3,,T6
+C6e79da34670a7131,HACD,y2025,Recommendation,Company or employer,Company or employer,Pending,L3,,T7
+C6e7deb1bbf685f31,HACD,y2025,Language models and assistants,Public body,Company or employer,Pending,L6,,T3
+C6eaf71a888285568,HACD,y2023,Recommendation,Public body,Company or employer,Pending,L6,L5,T4
+C6ebb340ec2d036d4,HACD,y2026plus,Language models and assistants,Company or employer,Public body,Pending,L6,,T5
+C6f0574374ca76ead,HACD,y2020to22,Facial recognition,Individual or creator,Other or mixed,Unknown,L1,,T2
+C6f7e492adaa604cb,China,unknown,Synthetic media,,,Unknown,L7,,T8
+C6f9021d1840799c9,HACD,y2024,Recommendation,Public body,Company or employer,Pending,L6,,T4
+C6fbcedcfa8383e29,HACD,y2026plus,Language models and assistants,Other or mixed,Company or employer,Pending,L3,,T7
+C6ffcf128fa2e328f,HACD,y2020to22,Automated assessment,Individual or creator,Company or employer,Settled,L1,,T1
+C701ebe937ab64fc1,HACD,y2024,Commerce and allocation,Public body,Company or employer,Pending,L6,,T3
+C70a946ac533bc634,HACD,y2025,Synthetic media,Public body,Company or employer,Pending,L6,,T3
+C710fee73417179a8,HACD,y2025,Language models and assistants,Individual or creator,Company or employer,Pending,L5,,T4
+C71378afe6c9a0034,HACD,y2023,Facial recognition,Individual or creator,Company or employer,Pending,L1,,T2
+C7152e782d823df7f,HACD,y2025,Language models and assistants,Public body,Company or employer,Pending,L6,,T4
+C71561b34973c05b8,HACD,y2020to22,Facial recognition,Individual or creator,Company or employer,Settled,L1,,T2
+C717e1a41f321cc7b,HACD,y2025,Language models and assistants,Individual or creator,Company or employer,Pending,L5,,T4
+C71830975d6df9cd8,China,unknown,Image or video generation,,,Unknown,L3,,T8
+C71aee2a2588730d9,HACD,y2025,Language models and assistants,Individual or creator,Company or employer,Dismissed,L2,,T4
+C71c23776959fcee5,HACD,y2024,Automated assessment,Individual or creator,Company or employer,Dismissed,L2,,T1
+C71cd8988a90f7635,HACD,y2020to22,Facial recognition,Individual or creator,Company or employer,Unknown,L1,,T2
+C72564928cf6fe7a0,HACD,y2020to22,Other or unspecified,Public body,Other or mixed,Defendant Won,L7,,T3
+C72d29c1376777655,HACD,y2025,Recommendation,Public body,Company or employer,Pending,L6,,T4
+C72e475c24b452908,HACD,y2020to22,Facial recognition,Individual or creator,Company or employer,Settled,L1,,T2
+C731077bb911adf80,HACD,y2023,Recommendation,Public body,Company or employer,Pending,L5,,T4
+C731411e20ab596a0,HACD,y2020to22,Language models and assistants,Individual or creator,Company or employer,Pending,L3,,T7
+C7395915d71f811f2,HACD,y2020to22,Facial recognition,Individual or creator,Company or employer,Settled,L1,,T2
+C7398bdefeaebb851,HACD,y2020to22,Facial recognition,Individual or creator,Other or mixed,Unknown,L1,,T2
+C739a84401a168185,HACD,y2023,Automated assessment,Other or mixed,Company or employer,Settled,L5,,T1
+C7421a7debb72eecc,HACD,y2024,Synthetic media,Individual or creator,Other or mixed,Pending,L1,,T5
+C74478793261078e0,HACD,y2024,Driving systems,Public body,Company or employer,Settled,L6,,T6
+C748a141cf7ef1868,HACD,y2023,Automated assessment,Individual or creator,Other or mixed,Pending,L2,,T1
+C74cf1a41d33ede1e,HACD,y2024,Recommendation,Public body,Company or employer,Pending,L5,,T4
+C74ff6e530087f014,HACD,y2025,Facial recognition,Individual or creator,Other or mixed,Pending,L4,,T2
+C751e7cc21dc19605,HACD,y2020to22,Facial recognition,Public body,Company or employer,Settled,L6,,T2
+C753f6138d86d33be,HACD,y2023,Driving systems,Public body,Company or employer,Plaintiff Won,L6,,T6
+C7545d07b8572eb1f,HACD,y2024,Synthetic media,Public body,Other or mixed,Unknown,L7,,T5
+C75955f9d5fff3285,China,y2024,Synthetic media,,,Unknown,L1,,T8
+C75a3f6462c6ec3d1,HACD,y2023,Language models and assistants,Other or mixed,Company or employer,Pending,L3,,T7
+C75d06920e4cff1e4,HACD,y2020to22,Other or unspecified,Public body,Public body,Plaintiff Won,L7,,T1
+C75f928a8675202d5,HACD,y2023,Automated assessment,Public body,Company or employer,Pending,L6,,T3
+C7654dea687549602,HACD,y2025,Synthetic media,Other or mixed,Company or employer,Pending,L4,,T1
+C767971c1e47e4e7a,HACD,y2023,Facial recognition,Individual or creator,Company or employer,Pending,L1,,T2
+C767d6e178cc898c7,HACD,before2020,Automated assessment,Individual or creator,Public body,Settled,L6,,T1
+C768258ac3c92f816,HACD,y2020to22,Facial recognition,Individual or creator,Company or employer,Pending,L1,,T2
+C76ad950b60d8fe35,HACD,y2020to22,Facial recognition,Public body,Company or employer,Settled,L6,,T2
+C76bb61910afd3f89,HACD,y2023,Synthetic media,Public body,Other or mixed,Unknown,L7,,T5
+C76c8b0c789331f14,HACD,y2025,Image or video generation,Individual or creator,Company or employer,Pending,L3,L2,T7
+C76e7cf278bf7ea45,China,y2020to22,Facial recognition,Individual or creator,Other or mixed,Unknown,L1,,T8
+C77046085b0d5d15e,HACD,y2025,Other or unspecified,Individual or creator,Company or employer,Pending,L4,,T1
+C771f3ab3d643d6dc,HACD,y2026plus,Language models and assistants,Individual or creator,Company or employer,Pending,L5,,T4
+C779f89812dd73c56,China,y2020to22,Synthetic media,,,Unknown,L1,,T8
+C783076d15762a25d,China,unknown,Synthetic media,,,Unknown,L7,,T5
+C78346eb3b92ef5d5,HACD,y2025,Driving systems,Individual or creator,Company or employer,Pending,L3,,T7
+C788149126f7b7b7c,HACD,y2024,Recommendation,Other or mixed,Company or employer,Pending,L5,,T4
+C7890cb3996a6b0a6,HACD,y2025,Synthetic media,Individual or creator,Public body,Pending,L4,L1,T5
+C791b835cfcb1a061,HACD,y2024,Other or unspecified,Other or mixed,Company or employer,Pending,L4,L6,T1
+C793975bbd478d6fe,HACD,y2024,Recommendation,Public body,Company or employer,Pending,L6,,T4
+C79bf764f4333539d,HACD,y2024,Synthetic media,Public body,Other or mixed,Pending,L6,,T1
+C79ffd35c0f38b75a,HACD,y2025,Image or video generation,Other or mixed,Company or employer,Pending,L3,,T7
+C7a3db8262a62abc0,HACD,y2024,Driving systems,Individual or creator,Company or employer,Settled,L5,,T6
+C7a439a0546bb1da9,China,unknown,Synthetic media,,,Unknown,L1,,T8
+C7a47d9111abcdb29,HACD,y2024,Automated assessment,Other or mixed,Other or mixed,Pending,L6,,T1
+C7a59ef0cabab1817,HACD,y2020to22,Driving systems,Public body,Company or employer,Settled,L6,,T6
+C7a635ae3958576d5,HACD,y2023,Language models and assistants,Individual or creator,Company or employer,Pending,L3,L1,T7
+C7a8d6015441ea9cc,HACD,before2020,Automated assessment,Individual or creator,Company or employer,Defendant Won,L1,,T3
+C7a9a51a0572a4045,HACD,y2024,Image or video generation,Company or employer,Company or employer,Pending,L3,,T5
+C7b10c1e763346380,HACD,y2020to22,Facial recognition,Individual or creator,Other or mixed,Unknown,L1,,T2
+C7b3bd1be05a3ebee,HACD,y2024,Language models and assistants,Individual or creator,Company or employer,Dismissed,L1,,T7
+C7ba97ad7ae7b6535,HACD,y2024,Language models and assistants,Public body,Company or employer,Settled,L6,,T3
+C7baa10e7d165ea9f,HACD,before2020,Recommendation,Individual or creator,Company or employer,Settled,L1,,T2
+C7bda0034ab64104f,HACD,y2024,Automated assessment,Other or mixed,Company or employer,Pending,L6,,T1
+C7c3c474dc1aefa48,HACD,y2026plus,Synthetic media,Individual or creator,Company or employer,Pending,L1,,T2
+C7cf75d1dfdac6dd8,HACD,y2020to22,Facial recognition,Individual or creator,Other or mixed,Defendant Won,L1,,T1
+C7d0712c07b236fed,HACD,before2020,Facial recognition,Individual or creator,Other or mixed,Unknown,L1,,T2
+C7d1654588eef1086,HACD,before2020,Automated assessment,Individual or creator,Company or employer,Plaintiff Won,L5,,T1
+C7d4e583edbc8e6a6,HACD,y2023,Recommendation,Public body,Company or employer,Pending,L6,,T4
+C7d9c4288eab94e00,China,y2023,Facial recognition,,,Unknown,L1,,T8
+C7df0cfd1de2aed6a,HACD,y2025,Synthetic media,Public body,Other or mixed,Pending,L7,,T5
+C7df2766703c7c0a4,HACD,y2025,Recommendation,Public body,Company or employer,Pending,L6,,T4
+C7e38eb8974cde685,HACD,y2024,Language models and assistants,Public body,Company or employer,Settled,L6,,T3
+C7e70ed27645575de,HACD,y2020to22,Synthetic media,Public body,Other or mixed,Plaintiff Won,L7,,T5
+C7e76ec98abe7b91f,HACD,y2020to22,Synthetic media,Individual or creator,Company or employer,Settled,L1,,T5
+C7f0b3395101b38da,China,y2024,Other or unspecified,,,Unknown,L3,,T8
+C7f4b50b0298588d4,China,unknown,Language models and assistants,,,Unknown,L5,L2,T8
+C7f8f0ee0ab183134,China,y2026plus,Driving systems,,,Unknown,L7,,T6
+C7fd01d113b4d8719,HACD,before2020,Driving systems,Individual or creator,Company or employer,Dismissed,L2,,T1
+C7fd7b49dbecb5f80,HACD,y2024,Facial recognition,Individual or creator,Company or employer,Pending,L1,,T2
+C8000adcc7542a93b,HACD,y2024,Recommendation,Public body,Company or employer,Pending,L6,,T4
+C801105023d3dcfc8,HACD,y2025,Other or unspecified,Individual or creator,Company or employer,Pending,L3,,T7
+C80aa17f424d53a39,HACD,y2023,Recommendation,Public body,Company or employer,Pending,L6,,T4
+C80bc5c6a56eb0e13,HACD,y2025,Recommendation,Public body,Company or employer,Pending,L6,,T4
+C80ca80bcb92a2c21,HACD,y2025,Automated assessment,Individual or creator,Company or employer,Pending,L1,,T3
+C80d06aaf250109c3,HACD,y2020to22,Recommendation,Individual or creator,Public body,Pending,L6,,T1
+C80e0109092a2b97c,HACD,y2020to22,Recommendation,Public body,Company or employer,Pending,L6,,T4
+C811abd92a2423a84,HACD,y2020to22,Recommendation,Individual or creator,Company or employer,Pending,L5,,T4
+C813b33562d4ec32c,HACD,y2026plus,Language models and assistants,Company or employer,Company or employer,Pending,L3,,T7
+C819808ef1ddc86bc,HACD,y2026plus,Language models and assistants,Public body,Company or employer,Settled,L4,,T3
+C81cde3bad3d995ba,HACD,y2020to22,Automated assessment,Public body,Other or mixed,Settled,L6,,T1
+C81e4c99bea7af782,HACD,y2025,Other or unspecified,Individual or creator,Company or employer,Pending,L3,,T7
+C8245b03112192b8d,HACD,y2024,Facial recognition,Individual or creator,Other or mixed,Pending,L1,,T2
+C82811daa8884bdcc,HACD,y2023,Automated assessment,Individual or creator,Company or employer,Pending,L1,,T1
+C82ad191051483c15,HACD,before2020,Facial recognition,Other or mixed,Company or employer,Unknown,L6,,T1
+C82b90f2738b6fa9e,HACD,y2024,Automated assessment,Other or mixed,Company or employer,Pending,L6,,T1
+C82dd95b6d6ec1ea9,HACD,y2025,Driving systems,Public body,Company or employer,Pending,L6,,T6
+C83679612905f61ea,HACD,y2025,Facial recognition,Individual or creator,Public body,Pending,L6,,T8
+C83c273bc39c17567,HACD,y2020to22,Facial recognition,Public body,Company or employer,Dismissed,L6,,T2
+C83cb29ee9fefeb6f,China,unknown,Synthetic media,,,Unknown,L1,,T8
+C83cda80b8034eed4,HACD,y2025,Language models and assistants,Individual or creator,Company or employer,Pending,L1,,T2
+C8420c727776d2706,China,unknown,Synthetic media,,,Unknown,L1,,T8
+C842fdd4b8173d12d,HACD,y2024,Synthetic media,Individual or creator,Other or mixed,Plaintiff Won,L1,,T5
+C8441bf973212dda7,HACD,y2023,Facial recognition,Individual or creator,Company or employer,Pending,L1,,T2
+C8447ab8e1fea11ab,China,unknown,Other or unspecified,,,Unknown,L1,,T8
+C850c62af75dc57e2,HACD,y2026plus,Image or video generation,Individual or creator,Company or employer,Pending,L3,,T7
+C852252149b0c6eb3,HACD,y2025,Synthetic media,Public body,Other or mixed,Pending,L7,,T5
+C857a45676a5a5ae4,HACD,before2020,Facial recognition,Individual or creator,Company or employer,Settled,L1,,T2
+C857a58c0a337511f,HACD,y2024,Driving systems,Individual or creator,Company or employer,Pending,L5,,T6
+C85ccf9e1f71926ff,HACD,y2026plus,Driving systems,Individual or creator,Company or employer,Pending,L3,,T7
+C8604a44d8e18a9de,HACD,y2026plus,Language models and assistants,Individual or creator,Company or employer,Pending,L1,,T2
+C8634db6ad6c349b6,HACD,y2026plus,Language models and assistants,Individual or creator,Company or employer,Pending,L5,,T4
+C8667c4f3e04bc5a2,HACD,y2025,Other or unspecified,Individual or creator,Company or employer,Pending,L3,L1,T7
+C8689fedc6b8291a3,HACD,y2024,Recommendation,Individual or creator,Company or employer,Pending,L2,,T3
+C86c0ceccc0aacbb2,HACD,y2026plus,Automated assessment,Other or mixed,Public body,Pending,L6,,T3
+C86e4f2abacd341db,HACD,y2024,Commerce and allocation,Public body,Company or employer,Settled,L6,,T3
+C86ec2879973af686,HACD,y2026plus,Facial recognition,Public body,Company or employer,Settled,L6,,T3
+C8725d63b10a180f9,HACD,y2026plus,Synthetic media,Individual or creator,Company or employer,Pending,L1,,T2
+C87ac5321535d814e,HACD,y2026plus,Image or video generation,Public body,Company or employer,Pending,L6,,T5
+C880664d07933d8b7,HACD,y2020to22,Facial recognition,Individual or creator,Other or mixed,Withdrawn,L1,,T2
+C8854c646541c0e9f,HACD,before2020,Automated assessment,Individual or creator,Public body,Settled,L6,,T1
+C885a1557c0cc6c75,HACD,y2025,Driving systems,Public body,Company or employer,Settled,L6,,T6
+C8863a9568baeb1c1,HACD,y2026plus,Synthetic media,Individual or creator,Company or employer,Pending,L1,,T2
+C886b3fda2dc6e037,HACD,y2025,Content assessment,Public body,Other or mixed,Plaintiff Won,L7,,T1
+C88833f6edac848b1,HACD,before2020,Automated assessment,Individual or creator,Public body,Plaintiff Won,L6,,T1
+C88bd95cdb78a8132,HACD,y2026plus,Driving systems,Individual or creator,Company or employer,Pending,L5,,T6
+C88c2413224c7aa38,HACD,y2023,Driving systems,Public body,Company or employer,Pending,L2,,T3
+C88d03bd7386fa335,HACD,y2020to22,Recommendation,Individual or creator,Company or employer,Settled,L3,,T3
+C88e0aaaa4dd7808d,HACD,y2025,Language models and assistants,Other or mixed,Company or employer,Pending,L3,,T7
+C88ef431cb5475613,HACD,before2020,Automated assessment,Public body,Company or employer,Defendant Won,L6,,T1
+C892512185e8ef911,HACD,y2025,Image or video generation,Public body,Other or mixed,Pending,L7,,T5
+C892ea3dc75b343d7,HACD,y2025,Language models and assistants,Company or employer,Company or employer,Pending,L3,L2,T7
+C89503dab08e16934,HACD,y2023,Automated assessment,Public body,Other or mixed,Settled,L6,,T3
+C89b1d482e2b08ca3,China,y2025,Image or video generation,,,Unknown,L3,,T8
+C89cd9dba39d8649b,HACD,y2023,Recommendation,Public body,Company or employer,Pending,L6,,T4
+C8a4a4eed14bfeab8,HACD,y2024,Synthetic media,Individual or creator,Other or mixed,Plaintiff Won,L1,,T5
+C8aa8c5a596dac422,HACD,y2020to22,Facial recognition,Individual or creator,Other or mixed,Pending,L1,,T2
+C8ac4353c99f1b575,HACD,y2023,Language models and assistants,Company or employer,Company or employer,Pending,L3,,T7
+C8ac726fe1eb7578b,HACD,y2023,Language models and assistants,Individual or creator,Other or mixed,Plaintiff Won,L8,,T4
+C8afbfbe3f3f6db10,HACD,y2024,Automated assessment,Other or mixed,Company or employer,Pending,L2,,T3
+C8b25b64c6bf81027,China,y2026plus,Driving systems,,,Unknown,L7,,T6
+C8b6f3141dd194e75,HACD,y2023,Other or unspecified,Individual or creator,Company or employer,Withdrawn,L4,,T1
+C8ba3c0abcf51437c,HACD,y2020to22,Facial recognition,Individual or creator,Company or employer,Settled,L1,,T2
+C8bfd0f878ffcea29,HACD,y2026plus,Synthetic media,Individual or creator,Company or employer,Pending,L1,,T2
+C8c0f3f1dc6d18c1a,HACD,y2024,Automated assessment,Company or employer,Company or employer,Pending,L3,,T3
+C8c0fa2cecd79dae1,HACD,y2025,Automated assessment,Individual or creator,Company or employer,Withdrawn,L1,,T1
+C8ccf6cb6634a8842,HACD,y2026plus,Driving systems,Company or employer,Public body,Pending,L6,,T6
+C8cd317ad2d2ba4e4,HACD,y2026plus,Driving systems,Public body,Company or employer,Pending,L6,,T6
+C8cf849a69f329dda,HACD,before2020,Automated assessment,Public body,Other or mixed,Plaintiff Won,L7,,T3
+C8d30ea5a641169d9,HACD,y2020to22,Facial recognition,Individual or creator,Other or mixed,Pending,L1,,T2
+C8d3559eb08daa5f2,HACD,y2026plus,Language models and assistants,Individual or creator,Other or mixed,Pending,L6,,T1
+C8d49b774fedd1ca3,HACD,y2023,Driving systems,Public body,Company or employer,Plaintiff Won,L6,,T6
+C8d8fd63a3012a124,HACD,y2025,Synthetic media,Individual or creator,Other or mixed,Pending,L5,,T5
+C8d99c5a4e0d7ca7d,HACD,y2026plus,Commerce and allocation,Public body,Company or employer,Pending,L6,,T3
+C8e10b53317461746,HACD,y2026plus,Language models and assistants,Individual or creator,Company or employer,Pending,L5,,T4
+C8e1b6fa8c32c4459,HACD,y2025,Language models and assistants,Public body,Company or employer,Settled,L6,,T3
+C8e6a857f4a3bec53,China,y2023,Synthetic media,,,Unknown,L3,,T8
+C8eb4282ad81a7914,China,unknown,Synthetic media,,,Unknown,L1,,T8
+C8ebd04be31aa72ae,China,unknown,Facial recognition,,,Unknown,L2,,T8
+C8ec215d8a958b6ab,HACD,y2026plus,Language models and assistants,Individual or creator,Company or employer,Pending,L1,,T5
+C8ef0db0268faaeff,HACD,y2025,Synthetic media,Public body,Other or mixed,Pending,L7,,T5
+C8f08423088c70e19,HACD,y2025,Commerce and allocation,Public body,Company or employer,Pending,L6,,T3
+C8f21c4a4a22c3c0b,HACD,y2025,Language models and assistants,Other or mixed,Company or employer,Unknown,L6,,T4
+C8f31d0fa1bc55770,HACD,y2020to22,Recommendation,Individual or creator,Company or employer,Pending,L5,,T4
+C8f4a2a800e0c9770,HACD,y2024,Synthetic media,Public body,Other or mixed,Defendant Won,L7,,T1
+C8f6773e4aafcab67,HACD,before2020,Facial recognition,Individual or creator,Company or employer,Settled,L1,,T2
+C8f68647b5ea2e85b,HACD,y2025,Image or video generation,Public body,Other or mixed,Plaintiff Won,L7,,T5
+C8f78cecb72f66726,HACD,y2023,Facial recognition,Individual or creator,Public body,Settled,L6,,T8
+C8fcc28f1d35c90d1,HACD,y2026plus,Language models and assistants,Individual or creator,Company or employer,Pending,L3,,T7
+C900874fbcaed8dbd,HACD,y2025,Synthetic media,Individual or creator,Company or employer,Pending,L1,,T2
+C90376f04f821db54,HACD,y2024,Language models and assistants,Individual or creator,Company or employer,Plaintiff Won,L8,,T4
+C905b104806f2e6e5,HACD,y2020to22,Recommendation,Individual or creator,Company or employer,Pending,L5,,T4
+C905d4b95cf1386fc,HACD,y2024,Driving systems,Public body,Company or employer,Settled,L6,,T6
+C90e327aba1a61d1d,HACD,y2024,Language models and assistants,Individual or creator,Company or employer,Pending,L2,,T3
+C910e6e89f811a231,HACD,y2024,Facial recognition,Individual or creator,Company or employer,Pending,L1,,T2
+C911f2dba0224fe85,HACD,before2020,Automated assessment,Individual or creator,Public body,Settled,L6,,T1
+C9134a48ade3d8e5d,HACD,y2026plus,Image or video generation,Individual or creator,Company or employer,Pending,L1,,T5
+C9153908a862c2bc5,HACD,y2020to22,Facial recognition,Individual or creator,Company or employer,Pending,L1,,T2
+C918e3a870b6a6074,HACD,before2020,Facial recognition,Individual or creator,Other or mixed,Unknown,L1,,T2
+C91a4faf8c1d5869f,HACD,y2020to22,Facial recognition,Individual or creator,Company or employer,Pending,L1,,T2
+C91baf69c91880395,HACD,before2020,Facial recognition,Individual or creator,Public body,Defendant Won,L7,,T1
+C91cdc093eb635cdd,HACD,y2024,Automated assessment,Individual or creator,Company or employer,Pending,L1,,T3
+C91d27eedfb37fe83,HACD,y2020to22,Facial recognition,Public body,Company or employer,Settled,L6,,T2
+C9210917f6374ef66,HACD,y2023,Image or video generation,Other or mixed,Company or employer,Withdrawn,L3,,T7
+C9243b12c9739055e,HACD,y2020to22,Automated assessment,Individual or creator,Company or employer,Pending,L2,,T3
+C926118defa67b4d0,China,unknown,Other or unspecified,,,Unknown,L4,,T8
+C929152e027b347a9,HACD,y2024,Language models and assistants,Individual or creator,Company or employer,Pending,L3,,T7
+C92fabc9e4f4a8364,HACD,y2025,Language models and assistants,Public body,Other or mixed,Plaintiff Won,L8,,T4
+C937396ffc0e3d5f3,HACD,y2024,Language models and assistants,Individual or creator,Company or employer,Pending,L3,,T7
+C93ae4d0e1dcfeda4,HACD,y2024,Other or unspecified,Other or mixed,Company or employer,Pending,L6,,T1
+C93cd72d9424f18db,HACD,y2025,Recommendation,Public body,Company or employer,Pending,L6,,T4
+C93e1e42ab58f7601,HACD,y2025,Language models and assistants,Individual or creator,Company or employer,Pending,L3,,T7
+C945007d433ea8f1b,HACD,y2025,Language models and assistants,Individual or creator,Company or employer,Pending,L5,,T4
+C9487947d5bf3d812,HACD,y2024,Recommendation,Public body,Company or employer,Pending,L6,,T4
+C949467a18958d65d,HACD,y2020to22,Other or unspecified,Other or mixed,Public body,Unknown,L6,,T1
+C94c2f1006c5b894a,HACD,y2025,Language models and assistants,Other or mixed,Company or employer,Pending,L3,,T7
+C94d0d325d1e2e0e6,HACD,y2024,Synthetic media,Individual or creator,Public body,Pending,L6,,T1
+C951bfe6f32335243,HACD,y2024,Recommendation,Public body,Company or employer,Pending,L6,,T4
+C953d49b1fe2f7a1b,HACD,y2026plus,Language models and assistants,Public body,Company or employer,Pending,L6,,T4
+C954ccae708446637,HACD,y2020to22,Automated assessment,Individual or creator,Public body,Settled,L6,,T6
+C95632f4c3b68e7cd,HACD,y2024,Automated assessment,Other or mixed,Company or employer,Pending,L6,,T1
+C95a4690d9845e846,HACD,y2025,Language models and assistants,Individual or creator,Company or employer,Pending,L1,,T2
+C960b1d3c4f8b668a,HACD,y2026plus,Synthetic media,Public body,Company or employer,Settled,L6,,T3
+C9647d214df4de832,HACD,y2020to22,Language models and assistants,Public body,Other or mixed,Plaintiff Won,L6,,T3
+C9653c9917c9378b3,HACD,y2023,Automated assessment,Other or mixed,Public body,Plaintiff Won,L6,,T1
+C965be3e7f4a306d3,HACD,y2025,Language models and assistants,Public body,Other or mixed,Pending,L6,,T3
+C9669be54aa00f126,HACD,y2024,Image or video generation,Individual or creator,Company or employer,Pending,L3,,T7
+C971851b2867a036b,HACD,before2020,Automated assessment,Other or mixed,Public body,Unknown,L6,,T2
+C9758babc097e4177,HACD,y2024,Facial recognition,Individual or creator,Other or mixed,Pending,L1,,T2
+C97ca2af7a793c1c5,HACD,before2020,Facial recognition,Individual or creator,Company or employer,Settled,L1,,T2
+C97e38c0712ee394f,HACD,y2024,Synthetic media,Public body,Other or mixed,Pending,L6,,T1
+C9807c56af7d89b59,HACD,y2024,Driving systems,Public body,Company or employer,Settled,L6,,T3
+C9858c35d5425dd8b,HACD,y2025,Facial recognition,Individual or creator,Other or mixed,Withdrawn,L1,,T2
+C985ca6bcc3f9e6f7,HACD,y2020to22,Driving systems,Individual or creator,Company or employer,Settled,L5,,T6
+C988c5804c79da9cf,HACD,y2023,Recommendation,Other or mixed,Company or employer,Pending,L5,,T4
+C989f36cc5d72a7fc,HACD,y2025,Recommendation,Individual or creator,Company or employer,Pending,L2,,T3
+C98a578041df68e42,China,unknown,Image or video generation,,,Unknown,L1,,T8
+C98f708739a4d44e6,HACD,y2024,Language models and assistants,Public body,Other or mixed,Settled,L6,,T3
+C99aa9480cda52c05,HACD,y2025,Recommendation,Individual or creator,Company or employer,Pending,L5,,T4
+C99b999e76cb565f6,HACD,y2026plus,Synthetic media,Individual or creator,Company or employer,Pending,L1,,T5
+C99dc126d323b34dd,HACD,y2025,Other or unspecified,Individual or creator,Company or employer,Pending,L1,,T2
+C9a1333b133a16ddb,HACD,y2025,Synthetic media,Other or mixed,Company or employer,Pending,L4,,T1
+C9af5adf4708527a2,HACD,y2024,Recommendation,Public body,Company or employer,Pending,L6,,T4
+C9bc69d2ac9311e43,HACD,before2020,Synthetic media,Individual or creator,Company or employer,Settled,L1,,T2
+C9bfaa550ba0f9066,HACD,y2025,Language models and assistants,Other or mixed,Company or employer,Pending,L6,,T4
+C9c4093ede39d0847,HACD,y2024,Other or unspecified,Public body,Company or employer,Settled,L6,,T3
+C9c42b0843e020f14,HACD,before2020,Automated assessment,Public body,Other or mixed,Defendant Won,L7,,T3
+C9cde047b623ce1f4,HACD,y2024,Content assessment,Individual or creator,Other or mixed,Defendant Won,L6,,T1
+C9cf569df791df714,HACD,y2020to22,Facial recognition,Individual or creator,Company or employer,Pending,L1,,T2
+C9d5cb561a5a0d481,HACD,before2020,Driving systems,Individual or creator,Company or employer,Settled,L6,,T8
+C9d84e82b3b381197,HACD,y2023,Language models and assistants,Individual or creator,Company or employer,Pending,L3,,T7
+C9da9eeb98cd38d1c,HACD,y2024,Language models and assistants,Public body,Other or mixed,Pending,L6,,T3
+C9e43e0bae0c20691,HACD,before2020,Automated assessment,Individual or creator,Public body,Plaintiff Won,L6,,T1
+C9e44177160bb979f,HACD,y2020to22,Automated assessment,Individual or creator,Public body,Settled,L6,,T6
+C9e911c14fa640108,HACD,y2024,Language models and assistants,Individual or creator,Other or mixed,Pending,L1,,T2
+C9ece37b84f994044,HACD,y2026plus,Driving systems,Individual or creator,Company or employer,Pending,L5,,T6
+C9ed3b65a5c5e4310,HACD,before2020,Language models and assistants,Company or employer,Company or employer,Settled,L3,,T2
+C9ed6fe536df39bb7,HACD,y2025,Language models and assistants,Individual or creator,Company or employer,Pending,L3,,T7
+C9f42be63ee9339d9,HACD,y2023,Driving systems,Public body,Company or employer,Settled,L6,,T6
+C9f4f46805f9356a7,HACD,y2024,Language models and assistants,Other or mixed,Company or employer,Dismissed,L3,,T7
+C9f7ee77abd678127,HACD,before2020,Automated assessment,Other or mixed,Public body,Plaintiff Won,L6,,T1
+C9f8bcce3c89ce422,China,unknown,Synthetic media,,,Unknown,L1,,T8
+C9faf1e1ce5a35a3c,HACD,y2026plus,Recommendation,Public body,Company or employer,Pending,L6,,T4
+C9fd22b7081b263ab,HACD,y2024,Commerce and allocation,Public body,Company or employer,Pending,L3,,T3
+C9fd2a6b036853dfd,HACD,y2020to22,Facial recognition,Individual or creator,Other or mixed,Pending,L1,,T2
+C9fd666fec3b3b741,HACD,y2026plus,Language models and assistants,Individual or creator,Company or employer,Pending,L5,,T4
+C9fec4a2d16f89254,HACD,y2020to22,Facial recognition,Individual or creator,Company or employer,Settled,L1,,T2
+C9fede7ead7f94588,HACD,y2023,Driving systems,Public body,Company or employer,Pending,L7,,T6
+C9ff98fa1235e6b9a,HACD,y2025,Language models and assistants,Company or employer,Company or employer,Pending,L3,,T7
+Ca0026d0c71e944ce,HACD,y2020to22,Automated assessment,Public body,Company or employer,Settled,L6,,T3
+Ca0180d8c9bd901c7,HACD,y2024,Facial recognition,Public body,Company or employer,Settled,L6,,T3
+Ca026bc31826777a7,HACD,y2026plus,Other or unspecified,Individual or creator,Company or employer,Pending,L3,,T7
+Ca0b5ce0c60d05d8e,HACD,y2023,Automated assessment,Public body,Company or employer,Pending,L6,,T3
+Ca0ced6874f7a424a,HACD,y2024,Language models and assistants,Public body,Other or mixed,Pending,L6,,T3
+Ca1338391e5db2eca,HACD,y2025,Automated assessment,Other or mixed,Public body,Pending,L6,,T1
+Ca18d4176fe55f7b5,HACD,before2020,Other or unspecified,Other or mixed,Public body,Unknown,L4,L6,T1
+Ca19699fa1f3db835,HACD,y2024,Language models and assistants,Public body,Other or mixed,Settled,L6,,T3
+Ca1b4493867d5f8db,HACD,y2026plus,Driving systems,Public body,Company or employer,Pending,L6,,T6
+Ca1be1fcad5858406,HACD,before2020,Facial recognition,Individual or creator,Company or employer,Dismissed,L1,,T2
+Ca1e23113644d298b,HACD,y2025,Language models and assistants,Individual or creator,Company or employer,Settled,L5,L2,T4
+Ca21c9921c70f1b97,HACD,before2020,Facial recognition,Individual or creator,Other or mixed,Unknown,L1,,T2
+Ca36b4277ef476544,HACD,y2023,Synthetic media,Public body,Other or mixed,Unknown,L7,,T5
+Ca3d6f09d297d37cf,HACD,y2026plus,Language models and assistants,Individual or creator,Company or employer,Pending,L1,,T2
+Ca451d8eaca158a75,HACD,y2024,Facial recognition,Public body,Company or employer,Settled,L6,,T3
+Ca46eeb5e1b0b221b,HACD,y2020to22,Synthetic media,Individual or creator,Company or employer,Settled,L1,L3,T4
+Ca488b4d8eea5d3aa,HACD,y2025,Language models and assistants,Public body,Company or employer,Pending,L6,,T4
+Ca4f439898d1bc49d,HACD,y2026plus,Language models and assistants,Public body,Company or employer,Settled,L4,,T5
+Ca509c088206a18fc,HACD,y2025,Language models and assistants,Individual or creator,Company or employer,Pending,L2,,T3
+Ca5246c2843b901fd,HACD,y2020to22,Facial recognition,Individual or creator,Other or mixed,Pending,L1,,T2
+Ca5440112e31896ee,HACD,y2024,Driving systems,Individual or creator,Company or employer,Pending,L5,,T6
+Ca545eb966f757d19,HACD,y2020to22,Other or unspecified,Individual or creator,Public body,Plaintiff Won,L6,,T1
+Ca55fa1cbda504382,HACD,y2020to22,Facial recognition,Individual or creator,Company or employer,Settled,L1,,T2
+Ca570e17c35996285,HACD,y2020to22,Automated assessment,Public body,Company or employer,Settled,L7,,T3
+Ca5a68d53b214fcec,HACD,y2025,Language models and assistants,Public body,Company or employer,Settled,L6,,T3
+Ca5ab005ab5bdfa0c,HACD,y2023,Image or video generation,Individual or creator,Public body,Plaintiff Won,L3,,T5
+Ca5b7fcef17669383,HACD,y2025,Language models and assistants,Public body,Company or employer,Settled,L6,,T3
+Ca5ff7d0e4fc2a494,HACD,y2024,Language models and assistants,Individual or creator,Other or mixed,Defendant Won,L8,,T3
+Ca6060d145dec5d48,HACD,before2020,Automated assessment,Individual or creator,Public body,Defendant Won,L6,,T1
+Ca69ac6c729494014,HACD,y2020to22,Facial recognition,Individual or creator,Company or employer,Settled,L1,,T2
+Ca6ab02ca9be85f2b,HACD,y2026plus,Synthetic media,Public body,Other or mixed,Pending,L7,,T5
+Ca6b0daf35e626509,HACD,y2026plus,Facial recognition,Individual or creator,Other or mixed,Pending,L1,,T2
+Ca6cf9182af5c1ebd,HACD,before2020,Automated assessment,Public body,Other or mixed,Defendant Won,L7,,T3
+Ca70b7d0d1f289d13,HACD,y2023,Driving systems,Individual or creator,Company or employer,Dismissed,L2,,T3
+Ca7531ca203970edc,HACD,y2023,Recommendation,Public body,Company or employer,Pending,L6,,T4
+Ca75b5c44df7bef46,China,unknown,Facial recognition,,,Unknown,L1,,T8
+Ca786c84950366adb,HACD,y2025,Language models and assistants,Company or employer,Company or employer,Pending,L1,,T3
+Ca7bd807548316c1b,HACD,y2020to22,Driving systems,Company or employer,Other or mixed,Dismissed,L1,,T8
+Ca7e81e202ed9bead,HACD,before2020,Automated assessment,Other or mixed,Public body,Unknown,L6,,T1
+Ca800c73ba67f1060,HACD,y2025,Language models and assistants,Individual or creator,Company or employer,Pending,L3,,T7
+Ca81ace6f9299cd27,HACD,y2024,Language models and assistants,Public body,Company or employer,Settled,L6,,T3
+Ca8caf8680135d179,HACD,y2020to22,Recommendation,Individual or creator,Company or employer,Unknown,L5,,T4
+Ca8f0a6640c8150fe,HACD,y2026plus,Image or video generation,Individual or creator,Company or employer,Pending,L1,,T5
+Ca958df259a9aaf8c,HACD,y2023,Automated assessment,Individual or creator,Public body,Plaintiff Won,L6,,T1
+Ca9964dd5708bec14,HACD,y2023,Automated assessment,Public body,Other or mixed,Pending,L6,,T3
+Ca99a6b0b984f91ca,HACD,before2020,Driving systems,Individual or creator,Company or employer,Plaintiff Won,L5,,T6
+Ca9af4f415e176edf,HACD,before2020,Automated assessment,Individual or creator,Company or employer,Settled,L1,,T3
+Caa0ccc88dfffe8f9,HACD,before2020,Driving systems,Company or employer,Company or employer,Settled,L3,,T6
+Caa0d29adb520ffee,HACD,before2020,Facial recognition,Individual or creator,Other or mixed,Unknown,L1,,T2
+Caa44d35f0f3129d0,HACD,y2024,Driving systems,Public body,Company or employer,Settled,L7,,T3
+Caa4c3d903a7d9351,HACD,y2020to22,Recommendation,Individual or creator,Company or employer,Pending,L5,,T4
+Caa83b6cdf7861dc6,HACD,before2020,Automated assessment,Other or mixed,Public body,Settled,L4,L6,T1
+Caaae2dc92d5008ba,HACD,y2025,Recommendation,Individual or creator,Company or employer,Pending,L5,,T4
+Caae229c52f91314a,HACD,y2020to22,Facial recognition,Individual or creator,Other or mixed,Pending,L1,,T2
+Cab07d976032df2fc,HACD,y2024,Content assessment,Public body,Other or mixed,Defendant Won,L7,,T6
+Cab2266573bddf7a4,HACD,y2025,Other or unspecified,Individual or creator,Company or employer,Pending,L1,,T5
+Caba92870db305b12,HACD,y2020to22,Facial recognition,Individual or creator,Company or employer,Settled,L1,,T2
+Cabd067e40daddfb0,HACD,y2026plus,Image or video generation,Company or employer,Public body,Pending,L3,,T5
+Cabe375f2ed88d568,HACD,y2024,Recommendation,Public body,Company or employer,Pending,L6,,T4
+Cac20df353c6248c7,HACD,y2020to22,Facial recognition,Individual or creator,Company or employer,Settled,L1,,T2
+Cac32f12e97b0e1b6,HACD,y2025,Language models and assistants,Company or employer,Company or employer,Pending,L3,,T6
+Cac459b50e441a61b,HACD,y2025,Image or video generation,Other or mixed,Company or employer,Pending,L3,,T7
+Cac72fc46039cb7f5,HACD,y2023,Recommendation,Public body,Company or employer,Pending,L6,,T4
+Cacaefb3125b661d8,HACD,y2023,Facial recognition,Individual or creator,Public body,Settled,L6,,T8
+Cacd8dc916bee94b6,HACD,y2024,Automated assessment,Public body,Company or employer,Settled,L6,,T3
+Caced91b48d851ea4,HACD,y2023,Recommendation,Public body,Company or employer,Settled,L6,,T3
+Cacf1fe526c94eacf,HACD,y2023,Facial recognition,Individual or creator,Public body,Dismissed,L6,,T8
+Cad927bd682949475,HACD,y2023,Facial recognition,Individual or creator,Company or employer,Pending,L1,,T2
+Cad9a4b9cb8f18f0c,China,unknown,Other or unspecified,,,Unknown,L4,,T8
+Cadb2aa60f2994eb5,HACD,y2020to22,Synthetic media,Individual or creator,Company or employer,Pending,L1,,T2
+Cadc4a7e9be8c6c5c,HACD,y2020to22,Facial recognition,Individual or creator,Company or employer,Pending,L1,,T2
+Cadefa27124e5bc71,HACD,before2020,Automated assessment,Public body,Other or mixed,Settled,L6,,T3
+Cae28442ac8eb3a75,HACD,y2024,Recommendation,Public body,Company or employer,Pending,L6,,T4
+Cae3694d7e66ff52e,HACD,y2023,Recommendation,Public body,Company or employer,Plaintiff Won,L6,,T4
+Cae3e312382cb6d79,HACD,y2020to22,Facial recognition,Individual or creator,Company or employer,Settled,L1,,T2
+Cae45e260813ea42c,HACD,y2023,Facial recognition,Other or mixed,Public body,Plaintiff Won,L6,,T1
+Cae57565b0322217e,HACD,y2020to22,Driving systems,Individual or creator,Company or employer,Defendant Won,L5,,T6
+Cae65e0f19ddf9dc8,HACD,y2026plus,Image or video generation,Individual or creator,Company or employer,Pending,L3,,T7
+Cae999907a7dfddff,HACD,y2025,Language models and assistants,Individual or creator,Company or employer,Pending,L1,,T8
+Caeb071f4d8d89b2b,HACD,y2023,Recommendation,Public body,Company or employer,Pending,L6,,T4
+Caf3943a4ff0208aa,HACD,y2025,Language models and assistants,Public body,Company or employer,Settled,L6,,T3
+Caf474aca47f4cd77,HACD,y2020to22,Recommendation,Individual or creator,Company or employer,Pending,L5,,T4
+Caf8c78fd5383f6ea,HACD,y2020to22,Recommendation,Individual or creator,Company or employer,Pending,L5,,T4
+Cafb6a8ed8b494055,HACD,y2025,Language models and assistants,Public body,Company or employer,Pending,L6,,T4
+Cafbedfe9a36b7b50,HACD,y2026plus,Language models and assistants,Individual or creator,Company or employer,Pending,L5,,T4
+Cafc014b1593eca5a,HACD,y2026plus,Synthetic media,Individual or creator,Company or employer,Pending,L1,,T5
+Cafe79d892cf9087c,HACD,y2024,Facial recognition,Individual or creator,Other or mixed,Pending,L1,,T2
+Caff1714e935ecde6,HACD,y2024,Language models and assistants,Individual or creator,Other or mixed,Dismissed,L6,,T1
+Cb03c28a0b7506d0b,HACD,y2026plus,Language models and assistants,Other or mixed,Company or employer,Pending,L1,,T5
+Cb0404acf17006760,HACD,y2025,Language models and assistants,Public body,Company or employer,Pending,L6,,T3
+Cb0669e4f18bbcaae,HACD,y2020to22,Automated assessment,Other or mixed,Public body,Plaintiff Won,L6,,T6
+Cb067f255196cb8f1,China,y2026plus,Driving systems,,,Unknown,L7,,T6
+Cb074990e0441ca40,China,before2020,Other or unspecified,,,Unknown,L3,,T8
+Cb090b6a3f90fc02e,HACD,y2024,Synthetic media,Individual or creator,Company or employer,Settled,L1,L3,T5
+Cb0f8c2c02e65428a,HACD,y2023,Language models and assistants,Company or employer,Company or employer,Dismissed,L3,,T1
+Cb140d490042824ee,HACD,y2025,Automated assessment,Individual or creator,Company or employer,Pending,L2,,T3
+Cb15309bc4fcf0efc,HACD,y2024,Language models and assistants,Public body,Company or employer,Settled,L6,,T3
+Cb15ea32e7b23714b,HACD,y2025,Synthetic media,Individual or creator,Company or employer,Pending,L1,,T2
+Cb16bd6920308b6b8,HACD,y2026plus,Language models and assistants,Individual or creator,Company or employer,Pending,L5,,T4
+Cb1ae574a9f4b417e,HACD,y2024,Synthetic media,Individual or creator,Company or employer,Settled,L1,L3,T5
+Cb2159e0203404604,HACD,y2026plus,Content assessment,Individual or creator,Other or mixed,Pending,L6,,T1
+Cb22fb4fc1abe675e,China,unknown,Other or unspecified,,,Unknown,L2,,T8
+Cb38b937c3169700a,China,unknown,Facial recognition,,,Unknown,L2,L1,T8
+Cb3f1ea94bc51aa5f,HACD,y2024,Facial recognition,Individual or creator,Company or employer,Pending,L1,,T2
+Cb4b7394e1c9b20f1,HACD,y2024,Language models and assistants,Public body,Company or employer,Settled,L6,,T3
+Cb4c335161e5ec2b8,HACD,y2026plus,Automated assessment,Individual or creator,Public body,Pending,L6,,T1
+Cb53eb875016c6de4,HACD,y2025,Driving systems,Individual or creator,Company or employer,Pending,L5,,T6
+Cb574e59e0d1a87b8,HACD,y2023,Language models and assistants,Individual or creator,Company or employer,Withdrawn,L1,,T2
+Cb59a4e3994fe04c6,HACD,y2024,Driving systems,Public body,Company or employer,Settled,L6,,T6
+Cb6f32d143c9ea00f,HACD,y2023,Recommendation,Other or mixed,Company or employer,Pending,L5,,T4
+Cb73d028a615f2cf2,HACD,y2026plus,Language models and assistants,Company or employer,Company or employer,Pending,L3,,T7
+Cb7462ecf29d6e504,HACD,y2026plus,Language models and assistants,Public body,Company or employer,Pending,L6,,T3
+Cb75a22572c9a6b30,HACD,y2024,Automated assessment,Public body,Company or employer,Settled,L3,,T3
+Cb79b2e3e30a2a3cf,HACD,y2026plus,Driving systems,Individual or creator,Company or employer,Pending,L5,,T6
+Cb7c868cb96dfce22,HACD,y2023,Synthetic media,Individual or creator,Other or mixed,Dismissed,L8,,T5
+Cb7e23436e630b531,HACD,y2024,Automated assessment,Public body,Company or employer,Settled,L6,,T3
+Cb7ee3d90d19337ea,HACD,y2024,Image or video generation,Public body,Other or mixed,Unknown,L7,,T5
+Cb888ab6a4a25f4b0,HACD,y2023,Recommendation,Public body,Company or employer,Pending,L6,,T4
+Cb8a5f1ddbf83501b,HACD,y2024,Facial recognition,Individual or creator,Company or employer,Pending,L1,,T2
+Cb8aaf2b01fc646c0,China,y2020to22,Language models and assistants,,,Unknown,L1,,T8
+Cb8d639f46c29f446,HACD,before2020,Synthetic media,Individual or creator,Public body,Plaintiff Won,L4,,T1
+Cb8f1f2f2ff2a17ef,HACD,y2024,Synthetic media,Company or employer,Public body,Pending,L6,,T5
+Cb9590bdb02ce1dc5,HACD,y2024,Automated assessment,Company or employer,Company or employer,Pending,L3,,T7
+Cb960a89d4c0251c2,HACD,y2024,Recommendation,Public body,Company or employer,Pending,L6,,T4
+Cb96c95cbb5714a01,HACD,y2025,Image or video generation,Company or employer,Public body,Pending,L3,,T5
+Cb994cf0c4f1e5ed2,HACD,y2026plus,Image or video generation,Public body,Company or employer,Pending,L6,,T5
+Cb9a78384de9658e0,China,y2023,Image or video generation,,,Unknown,L3,,T8
+Cba3a7b822dc1e3b4,HACD,y2020to22,Facial recognition,Individual or creator,Company or employer,Settled,L1,,T2
+Cba546909d28e613e,HACD,y2025,Language models and assistants,Individual or creator,Company or employer,Settled,L5,,T4
+Cba8f36dd6a36a270,HACD,y2020to22,Automated assessment,Individual or creator,Other or mixed,Settled,L2,,T1
+Cba90193038aba074,China,y2023,Synthetic media,,,Unknown,L1,,T8
+Cbaa5c35f03d3c2a2,HACD,before2020,Automated assessment,Other or mixed,Public body,Unknown,L4,L6,T1
+Cbab0af7c01bfa081,HACD,y2023,Driving systems,Public body,Company or employer,Settled,L6,,T6
+Cbaf6d2df931d3574,HACD,y2024,Facial recognition,Individual or creator,Other or mixed,Pending,L1,,T2
+Cbb088481b9bbbd0c,HACD,y2025,Facial recognition,Public body,Company or employer,Pending,L6,,T2
+Cbb2195193aba7c61,HACD,y2025,Language models and assistants,Individual or creator,Company or employer,Pending,L3,,T7
+Cbb9c055c4a5ae76d,HACD,y2024,Automated assessment,Public body,Other or mixed,Pending,L6,,T3
+Cbbb26534f7d4245f,HACD,y2020to22,Automated assessment,Company or employer,Company or employer,Defendant Won,L3,,T2
+Cbbf8392c837ee717,HACD,y2026plus,Recommendation,Public body,Company or employer,Settled,L6,,T3
+Cbc0bc957974847bf,HACD,y2026plus,Language models and assistants,Public body,Company or employer,Pending,L6,L5,T4
+Cbc16b7df4c53ab11,HACD,before2020,Automated assessment,Other or mixed,Other or mixed,Dismissed,L6,,T1
+Cbc29e5eccee4a35f,HACD,y2026plus,Image or video generation,Individual or creator,Company or employer,Pending,L3,,T7
+Cbc43fb24b8303f59,HACD,y2023,Recommendation,Individual or creator,Company or employer,Defendant Won,L5,,T4
+Cbc5fa88f0a6fd62e,China,unknown,Other or unspecified,,,Unknown,L8,,T8
+Cbc6bd36a16d6e529,HACD,y2020to22,Facial recognition,Individual or creator,Company or employer,Settled,L1,,T2
+Cbc7eda426e8fe288,HACD,before2020,Language models and assistants,Individual or creator,Company or employer,Dismissed,L1,,T1
+Cbc811c1c0fe35fa7,HACD,y2025,Facial recognition,Individual or creator,Company or employer,Pending,L4,,T1
+Cbcfd4d3c07330a7b,HACD,y2024,Language models and assistants,Public body,Company or employer,Settled,L6,,T3
+Cbd79d919abef4c69,HACD,y2024,Recommendation,Public body,Company or employer,Pending,L6,,T4
+Cbd7a75df4bfe43dd,HACD,before2020,Recommendation,Individual or creator,Company or employer,Defendant Won,L5,,T4
+Cbd7f8cc4593aa2c6,China,unknown,Facial recognition,,,Unknown,L1,,T8
+Cbdd8e6d01e57bf6a,HACD,before2020,Automated assessment,Individual or creator,Other or mixed,Settled,L2,,T1
+Cbe014dd39685193a,HACD,y2025,Synthetic media,Individual or creator,Other or mixed,Pending,L1,,T5
+Cbe1d38d35705a355,HACD,y2024,Language models and assistants,Individual or creator,Company or employer,Withdrawn,L1,,T2
+Cbe569e37d46ee21e,HACD,before2020,Driving systems,Public body,Other or mixed,Plaintiff Won,L7,,T6
+Cbf2cf0dabe774715,HACD,y2023,Language models and assistants,Company or employer,Company or employer,Pending,L3,,T7
+Cbf49bf683a0ae062,HACD,y2020to22,Facial recognition,Individual or creator,Other or mixed,Unknown,L1,,T2
+Cbf65800e3eaa422d,China,y2023,Synthetic media,,,Unknown,L1,,T8
+Cbf941a647985ea77,HACD,y2024,Other or unspecified,Public body,Company or employer,Pending,L6,,T3
+Cc0cd100e14df206a,HACD,y2026plus,Image or video generation,Individual or creator,Company or employer,Pending,L1,L5,T5
+Cc101d29df9820f8b,HACD,y2024,Image or video generation,Public body,Company or employer,Settled,L6,,T5
+Cc1306a00793328c6,HACD,y2026plus,Language models and assistants,Individual or creator,Company or employer,Pending,L3,,T7
+Cc153ce97ff852271,China,y2020to22,Facial recognition,,,Unknown,L1,,T8
+Cc1557400caea7fbd,HACD,y2023,Driving systems,Individual or creator,Company or employer,Settled,L5,,T6
+Cc1c89abb11531a78,HACD,y2026plus,Language models and assistants,Individual or creator,Other or mixed,Pending,L1,,T2
+Cc1d1c24b559a58eb,HACD,y2020to22,Facial recognition,Individual or creator,Other or mixed,Settled,L1,,T2
+Cc2022373e8b88599,HACD,y2020to22,Driving systems,Individual or creator,Company or employer,Settled,L5,,T6
+Cc20c93bc3c051e0f,HACD,y2020to22,Facial recognition,Individual or creator,Company or employer,Defendant Won,L1,,T2
+Cc225fd415844de5e,HACD,y2025,Recommendation,Individual or creator,Company or employer,Pending,L5,,T4
+Cc22f56f6ffebea9d,HACD,y2026plus,Language models and assistants,Individual or creator,Public body,Pending,L6,,T1
+Cc24d031fb36cc99d,HACD,before2020,Automated assessment,Individual or creator,Public body,Plaintiff Won,L2,,T1
+Cc30e80fe1b5b2f92,HACD,y2024,Automated assessment,Other or mixed,Company or employer,Pending,L1,,T1
+Cc3563eb03095dd12,HACD,y2025,Synthetic media,Public body,Other or mixed,Plaintiff Won,L7,,T5
+Cc372b35501b88373,HACD,y2024,Synthetic media,Individual or creator,Other or mixed,Pending,L5,,T5
+Cc3b37d5efd21b6c6,HACD,y2024,Recommendation,Public body,Company or employer,Pending,L6,,T4
+Cc3bb60dc19e2e6de,HACD,y2024,Driving systems,Public body,Company or employer,Settled,L6,,T6
+Cc40f4ea4f1832d84,HACD,y2025,Synthetic media,Individual or creator,Company or employer,Pending,L1,,T2
+Cc4188d8abbfa4441,HACD,y2023,Other or unspecified,Individual or creator,Company or employer,Pending,L4,,T1
+Cc427bdb490a516f4,HACD,y2025,Language models and assistants,Individual or creator,Company or employer,Pending,L3,,T7
+Cc464b14530cf4e9c,HACD,y2025,Language models and assistants,Individual or creator,Company or employer,Pending,L3,,T7
+Cc489b82197c19977,China,unknown,Other or unspecified,,,Unknown,L1,,T8
+Cc510ed804449b22a,HACD,before2020,Automated assessment,Individual or creator,Company or employer,Settled,L6,,T1
+Cc523c0e55db736a6,HACD,y2020to22,Language models and assistants,Individual or creator,Other or mixed,Plaintiff Won,L8,,T4
+Cc5597578edde0695,HACD,y2024,Other or unspecified,Other or mixed,Company or employer,Pending,L4,L6,T1
+Cc57fe1acceebf54b,HACD,y2025,Language models and assistants,Public body,Company or employer,Pending,L6,,T4
+Cc5f26f53a32eb6f0,HACD,y2024,Other or unspecified,Individual or creator,Public body,Defendant Won,L6,,T2
+Cc609ecd21b2ce09e,HACD,y2024,Automated assessment,Individual or creator,Company or employer,Pending,L4,,T1
+Cc6936b8f1f031c77,HACD,y2026plus,Language models and assistants,Individual or creator,Company or employer,Pending,L5,,T4
+Cc69f6bfeb18a8b16,China,unknown,Image or video generation,,,Unknown,L3,,T8
+Cc6b387b641ee096e,HACD,before2020,Automated assessment,Individual or creator,Company or employer,Pending,L6,,T1
+Cc6c07931ff733c41,China,unknown,Other or unspecified,,,Unknown,L7,,T8
+Cc73d24a38295fd20,HACD,y2024,Automated assessment,Individual or creator,Company or employer,Pending,L1,,T3
+Cc74350deed3176fc,HACD,y2025,Other or unspecified,Individual or creator,Company or employer,Pending,L3,,T7
+Cc78c76a763acee5f,HACD,y2024,Language models and assistants,Public body,Other or mixed,Plaintiff Won,L7,,T7
+Cc878cad4abf5051b,HACD,y2020to22,Recommendation,Public body,Other or mixed,Plaintiff Won,L7,,T8
+Cc87b5b6206648c50,HACD,y2023,Facial recognition,Individual or creator,Company or employer,Pending,L1,,T2
+Cc88390c38f1dad8d,HACD,y2026plus,Facial recognition,Public body,Company or employer,Settled,L6,,T2
+Cc8a907a0dce701f9,HACD,y2025,Content assessment,Individual or creator,Other or mixed,Pending,L6,,T1
+Cc8dd0c1758a122bb,HACD,y2023,Recommendation,Public body,Company or employer,Pending,L6,,T4
+Cc8df583e0e97e8c6,HACD,y2024,Image or video generation,Company or employer,Other or mixed,Pending,L3,,T7
+Cc8f752a80d40b4d4,HACD,y2020to22,Image or video generation,Individual or creator,Public body,Defendant Won,L3,,T5
+Cc94360b2f3d1c4ba,HACD,y2024,Driving systems,Individual or creator,Company or employer,Pending,L5,,T6
+Cc94dac5ef5e6f988,HACD,y2025,Language models and assistants,Individual or creator,Company or employer,Pending,L3,,T7
+Cc9576e9abe2b43ef,HACD,y2025,Facial recognition,Individual or creator,Company or employer,Pending,L4,,T1
+Cc969becdb506f789,HACD,y2020to22,Facial recognition,Individual or creator,Company or employer,Withdrawn,L1,,T2
+Cc98150bb0a5bd025,HACD,y2025,Synthetic media,Other or mixed,Other or mixed,Pending,L4,,T1
+Cc9e6e74bffc0e90d,HACD,y2026plus,Language models and assistants,Public body,Company or employer,Pending,L6,,T4
+Cca11d590b8bbf24c,HACD,y2024,Synthetic media,Public body,Company or employer,Settled,L6,,T3
+Cca23bebdbf7757be,HACD,y2020to22,Automated assessment,Public body,Company or employer,Settled,L6,,T2
+Cca40ad31333653cd,HACD,y2026plus,Language models and assistants,Individual or creator,Company or employer,Pending,L5,,T4
+Cca77185a1fe5f35f,HACD,y2025,Language models and assistants,Public body,Other or mixed,Settled,L6,,T3
+Ccad42b0dad4cc83b,HACD,y2025,Language models and assistants,Individual or creator,Company or employer,Pending,L2,,T3
+Ccaed9ac9a1e25238,HACD,y2025,Synthetic media,Other or mixed,Company or employer,Pending,L4,,T1
+Ccb30467e964e7d69,HACD,y2024,Automated assessment,Public body,Other or mixed,Defendant Won,L7,,T3
+Ccb3dc47128c72d27,HACD,y2026plus,Image or video generation,Individual or creator,Company or employer,Withdrawn,L3,,T7
+Ccc64e8b774f65449,HACD,y2024,Language models and assistants,Public body,Company or employer,Settled,L6,,T5
+Ccc9eaddcaaa9a392,HACD,before2020,Driving systems,Individual or creator,Company or employer,Settled,L5,,T6
+Ccce7399d36d61103,HACD,y2020to22,Automated assessment,Individual or creator,Public body,Settled,L6,,T1
+Cccf8cc11fd8bc250,HACD,y2020to22,Facial recognition,Individual or creator,Other or mixed,Dismissed,L1,,T2
+Cccfa2fc5ca9e3da9,HACD,y2026plus,Language models and assistants,Individual or creator,Company or employer,Pending,L4,,T1
+Ccd210aaa4d059a45,HACD,y2026plus,Language models and assistants,Public body,Company or employer,Pending,L6,,T4
+Ccd366a5f92ac3c46,HACD,y2023,Facial recognition,Individual or creator,Public body,Settled,L6,,T8
+Ccd9ec6cbb977d550,HACD,before2020,Facial recognition,Individual or creator,Company or employer,Settled,L1,,T2
+Ccdc14e21361020b9,HACD,y2020to22,Facial recognition,Public body,Company or employer,Dismissed,L6,,T2
+Ccde05f166fe1077c,HACD,y2026plus,Driving systems,Public body,Company or employer,Pending,L6,,T6
+Ccde5bbc92ef81638,China,y2023,Synthetic media,,,Unknown,L1,,T8
+Cce227a4e1557e6bd,HACD,y2024,Facial recognition,Individual or creator,Company or employer,Pending,L1,,T2
+Cce43714d3757910f,HACD,y2026plus,Language models and assistants,Public body,Company or employer,Pending,L6,L5,T4
+Cce6d35266b405bbc,HACD,y2025,Automated assessment,Company or employer,Company or employer,Pending,L2,,T1
+Cceb91971619d2d68,HACD,y2020to22,Language models and assistants,Company or employer,Company or employer,Plaintiff Won,L3,,T8
+Ccec9f319d52c2136,HACD,y2020to22,Facial recognition,Individual or creator,Company or employer,Pending,L1,,T2
+Cced908a28894ded4,HACD,before2020,Driving systems,Individual or creator,Public body,Unknown,L5,,T6
+Ccedfd4947a50c5ac,HACD,y2020to22,Automated assessment,Individual or creator,Public body,Settled,L2,,T1
+Ccf1cf4f141a395ec,HACD,y2024,Recommendation,Public body,Company or employer,Pending,L6,,T4
+Ccf2ec7b7040f9a0e,HACD,y2020to22,Driving systems,Individual or creator,Company or employer,Settled,L5,,T6
+Ccf69181dec9acd9a,HACD,y2023,Recommendation,Public body,Company or employer,Pending,L6,,T4
+Ccf6e0964739ca731,HACD,y2020to22,Facial recognition,Individual or creator,Company or employer,Pending,L1,,T2
+Ccf72366cd552e892,HACD,y2020to22,Facial recognition,Individual or creator,Public body,Unknown,L6,,T8
+Ccfbd5e148d1c5aed,HACD,y2023,Facial recognition,Individual or creator,Company or employer,Pending,L1,,T2
+Ccfd9db58b35602c0,HACD,y2023,Driving systems,Public body,Company or employer,Unknown,L6,,T3
+Ccfff4b203c43496d,HACD,y2024,Recommendation,Public body,Company or employer,Pending,L6,,T4
+Cd01dfee09795d468,HACD,y2020to22,Facial recognition,Public body,Company or employer,Dismissed,L6,,T2
+Cd046fb862b450ada,HACD,y2024,Synthetic media,Public body,Company or employer,Settled,L6,,T1
+Cd0933b772cf97cda,HACD,y2023,Automated assessment,Other or mixed,Company or employer,Defendant Won,L1,,T1
+Cd11754c4cfc6538b,HACD,y2026plus,Language models and assistants,Individual or creator,Company or employer,Pending,L1,,T2
+Cd136c5af361ae794,HACD,y2025,Language models and assistants,Company or employer,Company or employer,Pending,L1,,T3
+Cd13c9ab788edd74f,HACD,y2020to22,Facial recognition,Individual or creator,Company or employer,Settled,L1,,T2
+Cd14ec0716a4efb82,HACD,y2025,Language models and assistants,Company or employer,Company or employer,Pending,L3,,T7
+Cd1a1f2a7f0394cac,HACD,y2020to22,Facial recognition,Individual or creator,Company or employer,Pending,L1,,T2
+Cd1a51969f430accf,HACD,y2020to22,Facial recognition,Individual or creator,Company or employer,Settled,L1,,T2
+Cd1f9bf0ab2bbaa7b,HACD,y2020to22,Automated assessment,Public body,Other or mixed,Settled,L6,,T1
+Cd253db82f7acd7e5,HACD,y2024,Language models and assistants,Individual or creator,Company or employer,Pending,L3,,T7
+Cd2dddc5df44c0da0,HACD,y2020to22,Automated assessment,Individual or creator,Company or employer,Pending,L1,,T1
+Cd2fca7945fef3f5e,HACD,before2020,Automated assessment,Public body,Other or mixed,Plaintiff Won,L7,,T3
+Cd3110477ba7841df,HACD,y2025,Recommendation,Public body,Company or employer,Pending,L6,,T4
+Cd35297ce7007810f,China,unknown,Synthetic media,,,Unknown,L7,,T8
+Cd370bdb3f7b46860,HACD,y2026plus,Language models and assistants,Other or mixed,Company or employer,Pending,L3,,T7
+Cd389fc735ad54d8a,HACD,y2026plus,Synthetic media,Individual or creator,Company or employer,Pending,L1,,T2
+Cd3f34a0c1cbd5a85,HACD,y2024,Automated assessment,Public body,Company or employer,Pending,L6,,T3
+Cd4070d355553b354,HACD,y2026plus,Language models and assistants,Company or employer,Company or employer,Pending,L3,,T7
+Cd408041bead9a1c9,HACD,y2024,Recommendation,Public body,Company or employer,Pending,L6,,T4
+Cd40a9774a8181d52,HACD,y2025,Driving systems,Individual or creator,Company or employer,Pending,L2,,T3
+Cd454eefe7490c2f9,HACD,y2020to22,Other or unspecified,Other or mixed,Company or employer,Pending,L4,,T1
+Cd4572f2a3e2d0908,HACD,y2024,Language models and assistants,Public body,Company or employer,Settled,L6,,T3
+Cd4c86d6974412ba5,HACD,y2025,Language models and assistants,Company or employer,Company or employer,Pending,L3,L1,T5
+Cd4e698dc6a1a99e1,HACD,y2020to22,Recommendation,Individual or creator,Company or employer,Settled,L5,,T4
+Cd500f40896e837d9,HACD,y2024,Driving systems,Public body,Company or employer,Settled,L7,,T6
+Cd595722c1f5d0002,HACD,y2024,Synthetic media,Other or mixed,Other or mixed,Plaintiff Won,L6,,T1
+Cd59d792b5bd3b585,HACD,y2023,Recommendation,Individual or creator,Company or employer,Dismissed,L5,,T4
+Cd5ae0d4768d12916,HACD,y2026plus,Language models and assistants,Individual or creator,Company or employer,Pending,L1,,T5
+Cd5c93a2827fe671a,China,y2020to22,Commerce and allocation,,,Unknown,L2,,T8
+Cd632fa2f7e75e6a2,China,y2026plus,Driving systems,,,Unknown,L7,,T6
+Cd6423702289e636b,HACD,y2020to22,Language models and assistants,Individual or creator,Public body,Defendant Won,L3,,T1
+Cd659ecbc9d5f48d3,HACD,y2025,Facial recognition,Individual or creator,Public body,Pending,L6,,T8
+Cd66be6fb14708bf2,HACD,y2025,Image or video generation,Public body,Other or mixed,Plaintiff Won,L7,,T5
+Cd6956735f6506872,HACD,y2025,Language models and assistants,Public body,Company or employer,Settled,L6,,T3
+Cd6b7da9b5d0eafa2,HACD,y2023,Automated assessment,Public body,Company or employer,Settled,L6,,T3
+Cd793b2c4f1f0232a,HACD,y2024,Language models and assistants,Individual or creator,Company or employer,Pending,L3,,T7
+Cd7b73111dacb6ed5,HACD,y2026plus,Image or video generation,Individual or creator,Company or employer,Pending,L3,,T7
+Cd8068dbaeff99d8c,HACD,y2026plus,Image or video generation,Public body,Company or employer,Pending,L6,,T5
+Cd85596fca3b37e7f,HACD,before2020,Automated assessment,Individual or creator,Company or employer,Defendant Won,L1,,T1
+Cd871c5a6d7544e61,HACD,y2026plus,Automated assessment,Other or mixed,Other or mixed,Pending,L2,,T1
+Cd87d570f1e194ac8,HACD,y2023,Driving systems,Individual or creator,Company or employer,Settled,L2,,T6
+Cd897b257d31a9dc0,HACD,y2025,Recommendation,Public body,Company or employer,Pending,L3,,T3
+Cd8edf1734a888ad0,HACD,before2020,Other or unspecified,Company or employer,Company or employer,Settled,L3,,T1
+Cd9171529fc94b4b6,HACD,y2026plus,Automated assessment,Other or mixed,Public body,Pending,L6,,T1
+Cd91aaf7afce58782,HACD,y2020to22,Recommendation,Public body,Other or mixed,Defendant Won,L7,,T3
+Cd96de28305257685,China,unknown,Image or video generation,,,Unknown,L3,,T8
+Cd99d8d020201ba9a,HACD,y2024,Driving systems,Company or employer,Other or mixed,Pending,L2,,T6
+Cd9db1ca9a31b705e,HACD,y2026plus,Image or video generation,Public body,Company or employer,Pending,L6,,T5
+Cd9f09ee1f089f7c3,HACD,y2025,Language models and assistants,Individual or creator,Company or employer,Withdrawn,L1,L2,T2
+Cda1025ba2c7008dc,HACD,y2024,Facial recognition,Individual or creator,Other or mixed,Pending,L1,,T8
+Cda3fb9a4522cd5a8,HACD,before2020,Driving systems,Individual or creator,Company or employer,Settled,L2,,T6
+Cdac3670eaf6edf91,HACD,y2024,Recommendation,Public body,Company or employer,Pending,L6,,T4
+Cdb45fce507fe373d,HACD,y2020to22,Facial recognition,Individual or creator,Company or employer,Withdrawn,L1,,T2
+Cdb997d90aca4bf8c,HACD,before2020,Automated assessment,Individual or creator,Public body,Defendant Won,L7,,T1
+Cdb9a9adf319d3c68,HACD,y2026plus,Synthetic media,Individual or creator,Company or employer,Pending,L1,,T5
+Cdbdab9296d338e66,China,unknown,Image or video generation,,,Unknown,L3,,T8
+Cdbf38bbc345e1ff1,HACD,y2024,Language models and assistants,Other or mixed,Company or employer,Pending,L3,,T7
+Cdbfd6a2fe77b389f,HACD,before2020,Driving systems,Individual or creator,Company or employer,Pending,L5,,T6
+Cdc491a9d3f14381d,HACD,y2020to22,Recommendation,Individual or creator,Company or employer,Pending,L5,,T4
+Cdc5a08b754763a9b,HACD,y2020to22,Facial recognition,Individual or creator,Company or employer,Unknown,L1,,T2
+Cdcf22a5f2b9fad62,HACD,y2026plus,Language models and assistants,Company or employer,Company or employer,Pending,L3,,T7
+Cdd1b8eae37cedd43,HACD,y2024,Language models and assistants,Public body,Other or mixed,Settled,L6,,T3
+Cdd5cf1d19a4ae8f5,HACD,y2026plus,Language models and assistants,Company or employer,Company or employer,Pending,L3,,T7
+Cdd9375e0ff938865,HACD,y2024,Synthetic media,Public body,Other or mixed,Plaintiff Won,L7,,T5
+Cde35b3cbdc6e670c,China,y2023,Synthetic media,,,Unknown,L1,,T5
+Cde68aa82a2fb6789,HACD,y2025,Language models and assistants,Individual or creator,Company or employer,Dismissed,L1,,T2
+Cdf1745ea19d62665,HACD,y2025,Other or unspecified,Individual or creator,Company or employer,Pending,L4,,T1
+Cdf566e0e6bc5e526,HACD,y2023,Recommendation,Public body,Company or employer,Pending,L6,,T4
+Ce00d3cc82c497382,HACD,y2024,Automated assessment,Other or mixed,Other or mixed,Pending,L1,,T3
+Ce030f5ca693209dd,HACD,before2020,Automated assessment,Other or mixed,Public body,Defendant Won,L4,L6,T1
+Ce052097bf9f590a7,HACD,y2024,Facial recognition,Individual or creator,Other or mixed,Pending,L1,,T8
+Ce1c9e5066d85b5f1,HACD,y2023,Facial recognition,Public body,Company or employer,Settled,L6,,T3
+Ce1ddac78e103cced,HACD,before2020,Facial recognition,Individual or creator,Other or mixed,Unknown,L1,,T2
+Ce1f423aae5d3cd13,HACD,y2023,Synthetic media,Public body,Company or employer,Settled,L6,,T2
+Ce206ad0f4a96ba5c,HACD,y2020to22,Recommendation,Individual or creator,Company or employer,Settled,L3,,T3
+Ce211535755d822ba,HACD,y2025,Driving systems,Public body,Company or employer,Settled,L6,,T6
+Ce2589ed210f2ad4f,HACD,y2024,Automated assessment,Other or mixed,Company or employer,Pending,L4,,T1
+Ce25ab6ba646056c9,HACD,y2025,Driving systems,Public body,Company or employer,Pending,L6,,T6
+Ce27f4e401bd8dc67,HACD,y2024,Synthetic media,Public body,Other or mixed,Plaintiff Won,L7,,T5
+Ce2961db65dd07239,HACD,before2020,Driving systems,Individual or creator,Public body,Unknown,L5,,T6
+Ce2abc0740b25cc61,HACD,y2020to22,Automated assessment,Individual or creator,Public body,Settled,L6,,T6
+Ce2abe8b26178cc5e,HACD,y2020to22,Language models and assistants,Individual or creator,Company or employer,Defendant Won,L2,,T1
+Ce2aeecae70ce1b9f,HACD,y2025,Facial recognition,Individual or creator,Other or mixed,Pending,L1,,T2
+Ce2c39649464e25ad,HACD,y2020to22,Facial recognition,Individual or creator,Other or mixed,Pending,L1,,T2
+Ce32303a733bff737,HACD,before2020,Facial recognition,Individual or creator,Company or employer,Dismissed,L1,,T2
+Ce32711a94d83145e,HACD,y2023,Language models and assistants,Individual or creator,Company or employer,Pending,L3,,T7
+Ce37be1a4615e9ee0,HACD,y2020to22,Automated assessment,Individual or creator,Public body,Settled,L6,,T1
+Ce3c15e71d301a0bd,HACD,y2020to22,Synthetic media,Public body,Other or mixed,Plaintiff Won,L7,,T5
+Ce3f02a000f327369,HACD,y2026plus,Language models and assistants,Other or mixed,Company or employer,Pending,L3,,T7
+Ce44195c6a4194295,HACD,y2025,Synthetic media,Public body,Other or mixed,Plaintiff Won,L7,,T5
+Ce453a775829868b9,HACD,y2020to22,Other or unspecified,Public body,Company or employer,Settled,L4,,T1
+Ce48047d7c7e0db20,HACD,before2020,Automated assessment,Other or mixed,Public body,Settled,L4,L6,T1
+Ce48c73ce805adaa2,HACD,y2024,Synthetic media,Public body,Company or employer,Settled,L6,,T3
+Ce4d41ae46ebce388,HACD,y2024,Automated assessment,Public body,Company or employer,Settled,L3,,T3
+Ce4e7f74a8b227794,HACD,y2025,Automated assessment,Individual or creator,Company or employer,Pending,L1,,T1
+Ce52275449c5a49ee,China,unknown,Image or video generation,,,Unknown,L3,,T8
+Ce532e4d04c845410,HACD,y2025,Driving systems,Individual or creator,Company or employer,Pending,L5,,T6
+Ce5365d32b98f59b7,HACD,y2025,Language models and assistants,Other or mixed,Company or employer,Pending,L3,,T7
+Ce540dc3c9ecc8912,HACD,y2026plus,Synthetic media,Individual or creator,Company or employer,Pending,L1,,T2
+Ce56140f5c849472b,HACD,y2025,Facial recognition,Individual or creator,Company or employer,Pending,L1,,T2
+Ce56b36deb9c18af8,HACD,y2024,Recommendation,Public body,Company or employer,Pending,L6,,T4
+Ce5c07d8aee7e32cc,HACD,y2025,Other or unspecified,Company or employer,Company or employer,Pending,L3,,T7
+Ce616b64aeb563c51,HACD,y2024,Recommendation,Public body,Company or employer,Pending,L6,,T4
+Ce628fbd59e69776e,HACD,before2020,Driving systems,Public body,Company or employer,Defendant Won,L6,,T6
+Ce639f8433dc2aaef,HACD,y2025,Language models and assistants,Other or mixed,Company or employer,Pending,L3,,T7
+Ce64f990fe8871f38,HACD,y2025,Driving systems,Public body,Company or employer,Settled,L6,,T6
+Ce65a9ccd4dded00d,HACD,y2023,Language models and assistants,Individual or creator,Company or employer,Pending,L1,,T7
+Ce6ae85e465ec8943,HACD,y2024,Language models and assistants,Public body,Other or mixed,Settled,L6,,T3
+Ce71219d4ce6980ae,China,y2023,Synthetic media,,,Unknown,L1,,T8
+Ce72e979d415f8471,HACD,y2023,Language models and assistants,Company or employer,Company or employer,Plaintiff Won,L3,,T7
+Ce7605bbd69d0725a,HACD,y2025,Language models and assistants,Individual or creator,Company or employer,Pending,L5,,T4
+Ce76c37bd5df1e759,HACD,y2024,Language models and assistants,Individual or creator,Other or mixed,Plaintiff Won,L8,,T4
+Ce7a85d0aa0b3c1eb,HACD,y2025,Driving systems,Individual or creator,Company or employer,Pending,L5,,T6
+Ce82ee514f59fb653,HACD,y2020to22,Facial recognition,Individual or creator,Company or employer,Settled,L1,,T2
+Ce878b522d72eeb49,HACD,y2025,Language models and assistants,Company or employer,Company or employer,Pending,L3,,T1
+Ce9e06407aeb2f62c,HACD,y2024,Language models and assistants,Individual or creator,Company or employer,Settled,L5,,T4
+Ce9e20aa8c971ee07,HACD,y2020to22,Facial recognition,Individual or creator,Company or employer,Dismissed,L1,,T2
+Ce9e300a9352d3ffa,HACD,y2024,Language models and assistants,Public body,Company or employer,Settled,L6,,T3
+Cea20f203dc1c1ebe,HACD,y2020to22,Facial recognition,Individual or creator,Other or mixed,Settled,L1,,T2
+Cea39b04b9729dc5c,HACD,y2024,Language models and assistants,Public body,Company or employer,Settled,L6,,T3
+Cea485b092c04dcae,HACD,y2023,Language models and assistants,Individual or creator,Company or employer,Dismissed,L1,,T7
+Cea5646ae8177e2bc,HACD,y2020to22,Automated assessment,Individual or creator,Company or employer,Settled,L1,,T1
+Ceb4cbd5f9c2e506b,HACD,y2025,Image or video generation,Individual or creator,Company or employer,Pending,L1,,T5
+Cebc83d87a9edcd5d,HACD,y2024,Synthetic media,Individual or creator,Public body,Pending,L6,,T5
+Cebd476efaa41ad5d,HACD,y2025,Language models and assistants,Individual or creator,Company or employer,Pending,L5,L2,T4
+Cec08dacf2da00972,HACD,y2020to22,Recommendation,Individual or creator,Company or employer,Pending,L5,,T4
+Cec33c09888cb2a86,HACD,y2023,Recommendation,Public body,Company or employer,Pending,L6,L5,T4
+Cec997e28ee196892,HACD,before2020,Automated assessment,Public body,Other or mixed,Plaintiff Won,L7,,T3
+Cecf38701cb9c9cc4,HACD,y2026plus,Synthetic media,Public body,Company or employer,Settled,L6,,T3
+Ced06544391271be6,HACD,y2026plus,Other or unspecified,Individual or creator,Company or employer,Pending,L4,,T1
+Ced13126f76607c50,HACD,y2026plus,Image or video generation,Individual or creator,Company or employer,Pending,L3,,T7
+Ced56ba563aa264ee,HACD,y2025,Automated assessment,Individual or creator,Public body,Pending,L6,,T1
+Ced7e594ab7de9c4d,HACD,y2025,Language models and assistants,Individual or creator,Company or employer,Pending,L5,,T4
+Cedba63b5ef3a0d84,HACD,y2024,Language models and assistants,Individual or creator,Company or employer,Pending,L2,,T3
+Cedd38bc1f8858174,HACD,y2023,Language models and assistants,Public body,Other or mixed,Settled,L6,,T3
+Cede51bd0afb20ee9,China,y2025,Synthetic media,Individual or creator,Other or mixed,Unknown,L1,,T8
+Cedea9a5a2aebf28e,HACD,y2020to22,Language models and assistants,Public body,Other or mixed,Plaintiff Won,L6,,T3
+Cedf509608160c998,China,y2023,Synthetic media,,,Unknown,L1,,T8
+Cedf55183c7bddbed,HACD,y2020to22,Facial recognition,Individual or creator,Company or employer,Settled,L1,,T2
+Cee2e543da139565f,HACD,y2025,Facial recognition,Individual or creator,Other or mixed,Withdrawn,L1,,T2
+Cee95ca7c1d1ec9c1,HACD,before2020,Automated assessment,Public body,Company or employer,Settled,L6,,T3
+Ceef6dafd98f27f33,HACD,y2023,Other or unspecified,Other or mixed,Company or employer,Pending,L4,,T1
+Cef49698074c2c9d9,HACD,y2026plus,Recommendation,Public body,Company or employer,Pending,L6,,T4
+Cef4ced28bab55ecd,HACD,y2020to22,Facial recognition,Individual or creator,Other or mixed,Unknown,L1,,T2
+Cefd2b49e6d441f31,HACD,y2025,Recommendation,Public body,Company or employer,Pending,L6,,T4
+Cefe8b9704699bf91,HACD,y2020to22,Facial recognition,Individual or creator,Company or employer,Dismissed,L1,,T2
+Cf07a819697d56fed,HACD,before2020,Automated assessment,Other or mixed,Public body,Settled,L6,,T1
+Cf089b73f71ad00e0,HACD,y2020to22,Facial recognition,Individual or creator,Other or mixed,Pending,L1,,T2
+Cf0aa4e04f68f58a7,HACD,y2026plus,Language models and assistants,Individual or creator,Company or employer,Pending,L3,,T7
+Cf1210371faa6a5f8,HACD,y2026plus,Synthetic media,Public body,Company or employer,Settled,L6,,T3
+Cf1a00ec791a3f373,HACD,y2025,Language models and assistants,Public body,Other or mixed,Settled,L6,,T3
+Cf1ad0857ce931c7f,HACD,y2026plus,Automated assessment,Public body,Company or employer,Pending,L3,,T3
+Cf1af14b1a97885e9,HACD,y2025,Recommendation,Public body,Company or employer,Pending,L6,,T4
+Cf1d92013f4e6a593,HACD,y2023,Recommendation,Individual or creator,Company or employer,Plaintiff Won,L5,,T4
+Cf1e2da95d7321ff7,HACD,y2020to22,Automated assessment,Individual or creator,Public body,Defendant Won,L7,,T1
+Cf1f4919ea16cbf20,HACD,y2024,Language models and assistants,Individual or creator,Company or employer,Pending,L2,,T3
+Cf24273b129f46ffe,HACD,before2020,Driving systems,Individual or creator,Company or employer,Settled,L5,,T6
+Cf267c1ba4a54d327,China,unknown,Synthetic media,,,Unknown,L1,,T8
+Cf28cb91b4b477dcb,HACD,y2024,Driving systems,Public body,Other or mixed,Defendant Won,L7,,T1
+Cf2a432f4e1baf04a,HACD,y2025,Other or unspecified,Individual or creator,Company or employer,Pending,L4,,T1
+Cf2b22c033b342d83,HACD,y2025,Language models and assistants,Public body,Company or employer,Settled,L6,,T3
+Cf2dea2dceef9a110,HACD,y2024,Recommendation,Public body,Company or employer,Pending,L6,,T4
+Cf33c6e84949ca34e,HACD,before2020,Automated assessment,Individual or creator,Public body,Plaintiff Won,L6,,T1
+Cf3609136b3d96268,HACD,y2025,Automated assessment,Public body,Company or employer,Settled,L6,,T1
+Cf360dfc5c6353cf1,HACD,y2020to22,Driving systems,Individual or creator,Company or employer,Pending,L2,,T6
+Cf39803f53764d6b8,HACD,y2024,Language models and assistants,Individual or creator,Other or mixed,Plaintiff Won,L8,,T4
+Cf3bfbbde728bf233,HACD,y2023,Facial recognition,Individual or creator,Company or employer,Pending,L1,,T2
+Cf44b48668478afbb,HACD,y2025,Synthetic media,Company or employer,Public body,Pending,L6,,T5
+Cf488cebb38c30b92,HACD,y2025,Automated assessment,Public body,Other or mixed,Plaintiff Won,L7,,T3
+Cf52dc615f3b111ed,HACD,y2023,Driving systems,Company or employer,Other or mixed,Unknown,L2,,T6
+Cf549f4a43ede948b,HACD,y2024,Language models and assistants,Other or mixed,Company or employer,Pending,L3,,T7
+Cf559c897ef1dca0d,HACD,before2020,Recommendation,Individual or creator,Company or employer,Plaintiff Won,L5,,T4
+Cf576218b274d5aee,HACD,y2024,Language models and assistants,Public body,Company or employer,Settled,L6,,T3
+Cf5a35c4a6501bc45,HACD,y2025,Commerce and allocation,Public body,Other or mixed,Settled,L3,,T3
+Cf5b7d0718c849470,HACD,y2026plus,Image or video generation,Individual or creator,Company or employer,Pending,L3,,T7
+Cf5fe3893a1530895,HACD,y2020to22,Automated assessment,Other or mixed,Public body,Unknown,L6,,T1
+Cf629237500156b1c,HACD,y2026plus,Language models and assistants,Individual or creator,Company or employer,Pending,L1,,T7
+Cf64399045404936d,HACD,y2026plus,Image or video generation,Individual or creator,Company or employer,Pending,L1,,T5
+Cf67f4770838f0109,China,y2023,Image or video generation,,,Unknown,L3,,T8
+Cf6910c90ac5f21ef,HACD,y2024,Recommendation,Individual or creator,Company or employer,Pending,L5,,T4
+Cf697a7a4e64754f1,HACD,y2025,Image or video generation,Public body,Other or mixed,Plaintiff Won,L7,,T5
+Cf70684d5b7599904,HACD,y2026plus,Language models and assistants,Company or employer,Public body,Pending,L6,,T1
+Cf737225fc0ee169c,HACD,y2024,Automated assessment,Individual or creator,Other or mixed,Pending,L2,,T1
+Cf73acd3ab42e61e6,HACD,y2025,Language models and assistants,Company or employer,Company or employer,Pending,L3,,T7
+Cf76b3661f35f0aaf,HACD,before2020,Facial recognition,Individual or creator,Company or employer,Dismissed,L1,,T2
+Cf7a46d7f07f696c5,HACD,y2025,Language models and assistants,Individual or creator,Company or employer,Defendant Won,L8,,T4
+Cf7c73e3bd79979d0,HACD,y2023,Automated assessment,Individual or creator,Other or mixed,Pending,L2,,T1
+Cf7cacbb57815b780,HACD,before2020,Driving systems,Individual or creator,Public body,Unknown,L5,,T6
+Cf8322c18a2a84f3e,HACD,before2020,Synthetic media,Individual or creator,Company or employer,Settled,L1,,T2
+Cf89ebca3a54dd6ee,HACD,y2025,Language models and assistants,Public body,Company or employer,Pending,L6,,T4
+Cf8a232cadca82775,HACD,y2023,Facial recognition,Individual or creator,Company or employer,Pending,L1,,T2
+Cf8ba20d993a4f71e,HACD,y2025,Language models and assistants,Individual or creator,Company or employer,Pending,L1,,T2
+Cf8ea20019d807006,HACD,y2025,Language models and assistants,Public body,Company or employer,Pending,L6,,T4
+Cf8f3b515da984671,HACD,y2025,Driving systems,Public body,Company or employer,Settled,L6,,T6
+Cf90795ebebd9bf86,HACD,y2024,Language models and assistants,Public body,Other or mixed,Settled,L6,,T3
+Cf922e34d36f36928,HACD,y2026plus,Facial recognition,Individual or creator,Public body,Pending,L6,,T1
+Cf972965f0352723b,HACD,y2024,Language models and assistants,Individual or creator,Other or mixed,Unknown,L1,,T2
+Cf97fde496accb990,HACD,before2020,Automated assessment,Individual or creator,Public body,Plaintiff Won,L6,,T1
+Cf9845e79d9696887,HACD,y2024,Language models and assistants,Public body,Company or employer,Pending,L6,,T3
+Cf98ab9d37c6ac369,China,unknown,Commerce and allocation,,,Unknown,L3,,T8
+Cfa0560bc7c3dada7,HACD,before2020,Automated assessment,Individual or creator,Public body,Settled,L6,,T1
+Cfa37e3fe6a7b22d7,HACD,y2024,Language models and assistants,Public body,Company or employer,Settled,L6,,T3
+Cfa3f408428cc17c2,HACD,y2025,Synthetic media,Individual or creator,Other or mixed,Settled,L1,,T5
+Cfa50ab0953f15baf,HACD,before2020,Driving systems,Individual or creator,Public body,Unknown,L5,,T6
+Cfa98627363bfd933,HACD,y2025,Recommendation,Individual or creator,Company or employer,Pending,L5,,T4
+Cfa9f7024725ec3c8,HACD,before2020,Automated assessment,Individual or creator,Public body,Plaintiff Won,L6,,T1
+Cfaa6d62f52c81ca8,HACD,y2025,Synthetic media,Company or employer,Public body,Pending,L6,,T5
+Cfab4a864f2316d6a,HACD,y2025,Language models and assistants,Individual or creator,Company or employer,Pending,L3,,T7
+Cfabb77b33cca756f,China,unknown,Synthetic media,,,Unknown,L7,L1,T8
+Cfac814b07d2bff2f,China,y2024,Driving systems,,,Unknown,L7,,T6
+Cfaef8e43859783b0,HACD,y2020to22,Automated assessment,Public body,Other or mixed,Defendant Won,L7,,T3
+Cfb1ffcb853bcef86,HACD,before2020,Automated assessment,Individual or creator,Public body,Dismissed,L6,,T1
+Cfb68c0e7d4cd2d98,China,unknown,Synthetic media,,,Unknown,L7,,T8
+Cfb6ea7d1b83cf0c7,HACD,y2025,Facial recognition,Individual or creator,Other or mixed,Pending,L1,,T2
+Cfb8c257396407604,HACD,y2026plus,Image or video generation,Public body,Other or mixed,Pending,L7,,T5
+Cfbbe3b3431525595,HACD,y2020to22,Recommendation,Individual or creator,Company or employer,Pending,L5,,T4
+Cfbde5896854f5354,HACD,y2025,Language models and assistants,Individual or creator,Company or employer,Settled,L5,,T4
+Cfc1e067de3d7f8df,HACD,y2025,Synthetic media,Individual or creator,Other or mixed,Settled,L1,,T5
+Cfc3c81701a2648b0,HACD,before2020,Automated assessment,Public body,Company or employer,Settled,L6,,T3
+Cfc49f6e706b38be6,HACD,y2020to22,Facial recognition,Individual or creator,Company or employer,Settled,L1,,T2
+Cfc57a2b172fed495,HACD,y2024,Language models and assistants,Individual or creator,Company or employer,Pending,L2,,T3
+Cfc8b53283518fbef,HACD,y2025,Recommendation,Other or mixed,Company or employer,Pending,L2,,T3
+Cfc95f72ff270185c,HACD,y2023,Facial recognition,Individual or creator,Company or employer,Dismissed,L1,,T2
+Cfcb047ad6473df08,HACD,y2024,Driving systems,Individual or creator,Company or employer,Settled,L5,,T6
+Cfcc94a7eec1f60f1,HACD,y2024,Automated assessment,Individual or creator,Public body,Defendant Won,L7,,T3
+Cfcd876855c7c32dc,HACD,y2024,Facial recognition,Individual or creator,Company or employer,Settled,L1,,T2
+Cfceb7fadcb9e4c13,HACD,before2020,Automated assessment,Individual or creator,Company or employer,Settled,L1,,T3
+Cfd226b7e7ebaacab,HACD,y2024,Driving systems,Public body,Company or employer,Settled,L6,,T3
+Cfd5fd7fa6ed24a93,HACD,y2026plus,Language models and assistants,Individual or creator,Company or employer,Pending,L5,,T4
+Cfd63fde923f387d6,China,unknown,Other or unspecified,,,Unknown,L1,,T8
+Cfd8d2efa0aa5c4e9,HACD,before2020,Automated assessment,Other or mixed,Public body,Dismissed,L4,,T1
+Cfdae04146cd777a3,HACD,y2024,Automated assessment,Public body,Company or employer,Settled,L6,,T3
+Cfdb83e2b8484cc5c,HACD,y2020to22,Content assessment,Public body,Other or mixed,Defendant Won,L7,,T6
+Cfdf155ae5dabb89d,HACD,y2023,Language models and assistants,Individual or creator,Company or employer,Dismissed,L1,,T2
+Cfe124eea7153942c,HACD,y2020to22,Facial recognition,Individual or creator,Company or employer,Dismissed,L1,,T2
+Cfe92f9ffc0a7baab,HACD,y2024,Driving systems,Individual or creator,Company or employer,Pending,L5,,T6
+Cfe95bde20677dc0c,China,unknown,Other or unspecified,,,Unknown,L2,,T8
+Cfea7170c795d58b9,HACD,y2025,Recommendation,Public body,Company or employer,Pending,L6,,T4
+Cfee7d0857c0040e7,HACD,before2020,Automated assessment,Individual or creator,Public body,Plaintiff Won,L6,,T1
+Cff0eff33105ffe23,HACD,y2023,Image or video generation,Individual or creator,Company or employer,Pending,L3,,T7
+Cff269b878bd11094,HACD,before2020,Automated assessment,Other or mixed,Public body,Plaintiff Won,L4,,T1
+Cff8c6911856c1fe3,HACD,y2020to22,Driving systems,Individual or creator,Company or employer,Plaintiff Won,L5,,T6
+Cffafd9b3c7bc55f0,HACD,y2023,Automated assessment,Individual or creator,Company or employer,Pending,L3,,T3
+Cffbf9d0d11d4e5e5,HACD,y2025,Facial recognition,Individual or creator,Other or mixed,Withdrawn,L1,,T2

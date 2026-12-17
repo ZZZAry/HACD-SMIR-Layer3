@@ -1,0 +1,58 @@
+{
+  "T1": [
+    "医保|医疗保险|保險拒賠|拒赔|福利审核|福利资格|福利算法|社保算法|医疗算法|医疗人工智能|算法评分|信贷评分|信用评分|租房筛选|招聘算法|算法招聘|自动化招聘|employment screening|hiring algorithm|algorithmic hiring|algorithmic screening|credit scor|tenant screening|welfare algorithm|benefit algorithm|healthcare algorithm|insurance algorithm|insurance denial|healthcare ai|medical ai|automated decision|risk assessment",
+    "\\b(healthcare|health care|health insurance|insurance claim|medical|medicine|hospital|patient|welfare|social benefits|public benefits|social security|disability benefit|credit score|credit scoring|credit rating|tenant screening|rental screening|hiring|recruitment|employment screening|job application|employment decision|performance evaluation|admission decision|eligibility|risk scoring|risk score|public service)\\b|医疗|健康|诊疗|医院|病人|患者|医保|保险理赔|拒赔|福利|社保|补贴|低保|救助|信贷|信用评分|信用评估|租房审核|租户筛选|招聘|求职|招工|简历筛选|资格审核|资格评估|评分规则|考试评分|录取规则|公共服务"
+  ],
+  "T2": [
+    "人脸识别|面部识别|刷脸|生物识别|人脸信息|面容识别|facial recognition|face recognition|face scanning|facial scan|biometric|faceprint",
+    "\\b(face recognition|facial recognition|face detection|facial detection|face scan|face scanning|facial data|face data|biometric|fingerprint|fingerprints|iris scan|iris recognition|voiceprint|surveillance|privacy|personal data|personal information|data protection|identity verification)\\b|人脸|面部|面容|刷脸|生物识别|指纹|虹膜|声纹|隐私|个人信息|个人数据|数据保护|信息泄露|身份验证|监控识别|监视"
+  ],
+  "T3": [
+    "算法监管|人工智能监管|人工智能治理|AI监管|AI治理|算法治理|算法歧视|算法问责|自动化监管|虚假宣传|虚假广告|算法投资|人工智能投资|人工智能法规|AI立法|人工智能立法|ai regulation|ai governance|ai oversight|algorithmic accountability|algorithmic bias|algorithmic discrimination|ai legislation|ai law|ai act|ai investment|ai securities|ai washing|automated regulation|ai policy|algorithm regulation|ai regulation|ai safety",
+    "\\b(investment|investor|shareholders?|stocks?|securities|financial market|advertising|advertisement|marketing|false advertising|false claim|misleading claim|regulation|regulatory|regulator|governance|oversight|accountability|discrimination|discriminatory|fairness|unfair|ethical|ethics|risk management|public policy|legislation|lawmakers|compliance|consumer protection)\\b|投资|投资者|股东|股票|证券|金融市场|商业宣传|营销|广告|虚假宣传|夸大宣传|误导|监管|治理|政策|问责|歧视|偏见|公平|不公平|伦理|风险管理|立法|合规|消费者权益"
+  ],
+  "T4": [
+    "算法推荐|推荐算法|推荐系统|平台推荐|信息茧房|算法推送|聊天机器人|心理健康|ai伴侣|人工智能伴侣|人工智能聊天|ai聊天|聊天ai|chatbot|recommender system|recommendation algorithm|algorithmic recommendation|social media algorithm|chatbot|ai companion|ai therapist|ai mental health|mental health ai|recommender algorithm",
+    "\\b(recommender|recommendation|recommendations|ranking|feed|social media|social platform|content moderation|content recommendation|chatbot|chat bot|conversation|conversational|companion|mental health|depression|suicide|self.harm|therapy|therapist|emotional support)\\b|推荐|推送|排序|信息流|社交媒体|社交平台|平台内容|内容审核|机器人聊天|聊天机器人|对话|虚拟伴侣|情感陪伴|心理健康|抑郁|自杀|心理咨询|心理治疗|情感支持"
+  ],
+  "T5": [
+    "深度伪造色情|深度合成色情|ai色情|AI色情|ai裸照|AI裸照|ai裸图|AI裸图|换脸色情|换脸裸照|不雅换脸|合成色情|合成裸照|深伪裸照|声音克隆|语音克隆|ai拟声|AI拟声|人工智能语音合成|deepfake porn|deepfake nude|non.consensual intimate|synthetic porn|ai porn|ai.generated nudes|voice clon|cloned voice|synthetic voice|ai voice",
+    "\\b(pornography|pornographic|sexual content|sexual image|sexual images|explicit image|explicit images|nudes?|naked|intimate image|intimate images|nonconsensual|non.consensual|voice cloning|voice clone|synthetic speech|voice synthesis|voice generator|voice impersonation|audio deepfake)\\b|色情|不雅|淫秽|裸照|裸图|裸像|性影像|私密影像|亲密影像|成人内容|性剥削|声音克隆|克隆声音|声音合成|语音合成|声音伪造|配音|拟声"
+  ],
+  "T6": [
+    "自动驾驶|无人驾驶|智能驾驶|辅助驾驶|智驾|特斯拉自动驾驶|autonomous driv|self.driving|driverless car|driverless vehicle|autopilot|full self.driving|driver assistance|autonomous vehicle|robotaxi|自动泊车",
+    "\\b(autonomous vehicle|autonomous vehicles|autonomous car|autonomous cars|self.driving|driverless|automated driving|automated vehicle|driving assistance|driver assistance|autopilot|robotaxi|tesla fsd|autonomous taxi|vehicle safety|traffic collision|car accident|car crash)\\b|自动驾驶|无人驾驶|无人车|智能驾驶|辅助驾驶|智驾|自动泊车|自动驾驶出租车|交通事故|车辆安全|行车安全|驾驶安全|车辆碰撞|车祸"
+  ],
+  "T7": [
+    "ai训练数据|AI训练数据|人工智能训练数据|大模型训练数据|爬取训练数据|训练数据版权|ai版权|AI版权|人工智能版权|ai绘画版权|人工智能绘画|生成式ai版权|生成式AI版权|模型训练侵权|ai artwork|ai art copyright|training data|train.{0,150}copyright|copyright.{0,150}training|generative ai.{0,150}copyright|copyright.{0,150}generative ai|ai copyright|ai.{0,150}intellectual property|stable diffusion|midjourney|data scraping|data scraping.{0,150}ai|ai art theft|ai image generat",
+    "\\b(copyright|copyrights|intellectual property|copyright infringement|infringement|licensing|licence|license|plagiarism|training data|dataset|data scraping|web scraping|scraping|artist|artists|artwork|illustrator|illustration|creator|creators|creative work|authorship|author rights|patent|trademark|trade secret|open source|generative art|image generation)\\b|版权|著作权|知识产权|侵权|授权|许可|抄袭|剽窃|训练数据|训练集|数据采集|数据抓取|爬虫|画师|艺术家|插画|创作者|原创作品|作者权益|商业秘密|专利|商标|开源|生成图片|绘画"
+  ],
+  "T8": [
+    "ai换脸|AI换脸|人工智能换脸|深度换脸|深度伪造|深度合成|deepfake|deep fake|face.swap|faceswap|ai impersonat|ai.generated impersonat|ai likeness|digital likeness|ai voice impersonat|人工智能冒充|ai冒充|AI冒充",
+    "\\b(deepfake|deepfakes|deep fake|face swap|face swapping|faceswap|face replacement|face synthesis|impersonation|impersonate|impersonating|identity theft|identity fraud|synthetic media|synthetic image|synthetic video|image manipulation|likeness|portrait rights|publicity rights|defamation|reputation|voice cloning|cloned voice)\\b|换脸|变脸|换头|深度伪造|深度合成|合成视频|合成影像|伪造视频|假冒|冒充|身份盗用|肖像|名誉|诽谤|人格权|合成声音|声音克隆|声纹伪造"
+  ],
+  "L1": [
+    "privacy|personal data|personal information|identity|portrait|likeness|defamation|reputation|harass|隐私|个人信息|肖像|名誉|人格|面部|人脸|生物识别|换脸"
+  ],
+  "L2": [
+    "property|contract|financial|investment|payment|compensation|consumer|insurance|claim|denial|loss|fraud|财产|合同|消费|财务|投资|保险|拒赔|赔偿|费用|经济损失|杀熟"
+  ],
+  "L3": [
+    "copyright|intellectual property|trademark|patent|licen[cs]|training data|scrap|plagiar|artists|版权|著作权|知识产权|商标|专利|训练数据|盗图|抄袭|画师|创作者"
+  ],
+  "L4": [
+    "employ|worker|hiring|recruit|workplace|job|labor|labour|wage|招聘|劳动|员工|雇佣|就业|用工|工作场所|失业|岗位"
+  ],
+  "L5": [
+    "injur|damage|accident|crash|harm|safety|negligence|suicide|killed|death|wrongful|伤害|事故|碰撞|安全|损害|侵权|死亡|致死|自杀"
+  ],
+  "L6": [
+    "regulat|government|agency|public polic|welfare|benefit|law enforcement|governance|oversight|监管|政府|政策|治理|行政|公共服务|福利|执法|立法"
+  ],
+  "L7": [
+    "criminal|prosecut|convict|arrest|prison|police|crime|fraud|sentenc|刑事|犯罪|警方|逮捕|判刑|量刑|侦查|检察|诈骗"
+  ],
+  "L8": [
+    "court|lawsuit|judg|lawyer|attorney|litigation|legal|evidence|citation|hallucinat|法院|司法|诉讼|律师|法官|证据|判例|庭审|幻觉|编造"
+  ]
+}

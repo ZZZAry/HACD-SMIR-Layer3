@@ -1,0 +1,17 @@
+code,scheme,label_en,label_zh
+L1,Legal,Personality rights,人格权纠纷
+L2,Legal,Property and transactional rights,财产权益纠纷
+L3,Legal,Intellectual property and competition,知识产权与竞争纠纷
+L4,Legal,Employment and labor,劳动用工纠纷
+L5,Legal,Tort liability,侵权责任纠纷
+L6,Legal,Administrative management and regulation,行政管理与监管争议
+L7,Legal,Criminal liability and procedure,刑事责任与刑事程序争议
+L8,Legal,Judicial procedure and litigation integrity,司法程序与诉讼诚信争议
+T1,STM,"Public welfare, healthcare and evaluation rules",公共福利、医疗与评价规则
+T2,STM,Facial recognition and biometric privacy,面部识别与生物识别隐私
+T3,STM,"Investment, commercial promotion and regulation",投资、商业宣传与监管
+T4,STM,"Platform recommendations, chat and mental health",平台推荐、聊天与心理健康
+T5,STM,Synthetic explicit imagery and voice,合成露骨影像与声音
+T6,STM,Autonomous driving and vehicle safety,自动驾驶与车辆安全
+T7,STM,Training data and copyright,训练数据与版权
+T8,STM,AI face-swapping and civil rights disputes,AI 换脸与民事权益争议

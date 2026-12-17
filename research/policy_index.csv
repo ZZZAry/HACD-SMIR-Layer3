@@ -1,0 +1,22 @@
+instrument_id,region,type,title_en,title_zh,source_url
+32024R1689,EU,regulation,EU AI Act (Reg 2024/1689),,https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1689
+32016R0679,EU,regulation,GDPR (Reg 2016/679),,https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32016R0679
+32022R2065,EU,regulation,Digital Services Act (Reg 2022/2065),,https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32022R2065
+32022R1925,EU,regulation,Digital Markets Act (Reg 2022/1925),,https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32022R1925
+32023R2854,EU,regulation,Data Act (Reg 2023/2854),,https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023R2854
+32022R0868,EU,regulation,Data Governance Act (Reg 2022/868),,https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32022R0868
+32019L1024,EU,directive,Open Data Directive (Dir 2019/1024),,https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32019L1024
+32024L2853,EU,directive,Product Liability Directive (Dir 2024/2853),,https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024L2853
+32023R1781,EU,regulation,European Chips Act (Reg 2023/1781),,https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023R1781
+EO-14110,US,executive_order,EO 14110 Safe/Secure/Trustworthy AI (2023),,https://www.federalregister.gov/documents/2023/11/01/2023-24283/safe-secure-and-trustworthy-development-and-use-of-artificial-intelligence
+EO-14179,US,executive_order,EO 14179 Removing Barriers to American Leadership in AI (2025),,https://www.govinfo.gov/content/pkg/DCPD-202500170/pdf/DCPD-202500170.pdf
+NIST-AI-RMF-1.0,US,standard,NIST AI RMF 1.0 (NIST AI 100-1),,https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf
+NIST-AI-600-1,US,standard,NIST Generative AI Profile (NIST AI 600-1),,https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf
+CAC-2023-15,CN,regulation,,生成式人工智能服务管理暂行办法,https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm
+CAC-2026-21,CN,regulation,,人工智能拟人化互动服务管理暂行办法,https://www.gov.cn/gongbao/2026/issue_12806/202606/content_7072472.html
+CN-2022-SF,CN,regulation,,互联网信息服务算法推荐管理规定,https://www.cac.gov.cn/2022-01/04/c_1642894606364259.htm
+CN-2022-DS,CN,regulation,,互联网信息服务深度合成管理规定,https://www.cac.gov.cn/2022-12/11/c_1672221949354811.htm
+CN-2025-MARK,CN,regulation,,人工智能生成合成内容标识办法,https://www.cac.gov.cn/2025-03/14/c_1743654684782215.htm
+CN-2024-790,CN,regulation,,网络数据安全管理条例（国务院令第790号）,https://www.gov.cn/zhengce/zhengceku/202409/content_6977767.htm
+CN-2025-AIP,CN,policy,,国务院关于深入实施“人工智能+”行动的意见,https://www.gov.cn/zhengce/zhengceku/202508/content_7037862.htm
+CN-2025-FRAME,CN,framework,,人工智能安全治理框架2.0（PDF）,https://www.cac.gov.cn/rootimages/uploadimg/1759653474200838/1759653474200838.pdf

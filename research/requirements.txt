@@ -1,0 +1,11 @@
+# Optional plotting, comparisons and embedding tools. Core analyze.py needs only Python 3.9+.
+# Tested optional package versions on Python 3.12.
+numpy==2.5.5
+scipy==1.18.1
+matplotlib==3.11.2
+pandas==3.1.2
+scikit-learn==1.10.0
+statsmodels==0.15.0
+hdbscan==0.8.44
+umap-learn==0.6.0
+jieba==0.42.1

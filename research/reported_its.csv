@@ -1,0 +1,19 @@
+event,platform,log_level_change,star_in_figure
+ChatGPT launch,Zhihu,2.93,1
+Deep synthesis regulations,Zhihu,1.50,0
+Anthropomorphic interaction rules,Zhihu,1.09,0
+ChatGPT launch,Weibo,0.74,0
+US EO 14110,Reddit,0.69,0
+Algorithmic recommendation regulations,Zhihu,0.54,0
+Deep synthesis regulations,Bilibili,0.39,1
+ChatGPT launch,Bilibili,0.36,1
+EU AI Act,Reddit,0.31,0
+Deep synthesis regulations,Weibo,0.25,0
+Anthropomorphic interaction rules,Bilibili,0.24,0
+AI-generated labeling rules,Bilibili,0.13,0
+Algorithmic recommendation regulations,Weibo,-0.02,0
+AI-generated labeling rules,Zhihu,-0.16,0
+Anthropomorphic interaction rules,Weibo,-0.20,0
+Algorithmic recommendation regulations,Bilibili,-0.30,0
+AI-generated labeling rules,Weibo,-0.46,0
+Generative AI measures,Bilibili,-0.51,1
